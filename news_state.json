@@ -401,6 +401,13 @@
   "https://cointelegraph.com/news/crypto-atm-kiosks-face-potential-january-deadline-in-massachusetts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
  ],
  "x_last": {},
- "pool": [],
+ "pool": [
+  {
+   "src": "Decrypt",
+   "title": "What Is Qwen? A Guide to Alibaba’s AI Model Family",
+   "link": "https://decrypt.co/resources/what-is-qwen-guide-alibaba-ai-model-family",
+   "ts": 1795968062.0
+  }
+ ],
  "last_sent": "2026-11-29"
 }
