@@ -398,220 +398,48 @@
   "https://cointelegraph.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "https://cointelegraph.com/opinion/ai-agents-can-already-move-money-who-is-accountable-when-they-get-it-wrong?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "https://www.coindesk.com/business/2026/11/29/former-binance-boss-cz-blasts-outrageously-false-netflix-ftx-show-the-altruists",
-  "https://cointelegraph.com/news/crypto-atm-kiosks-face-potential-january-deadline-in-massachusetts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  "https://cointelegraph.com/news/crypto-atm-kiosks-face-potential-january-deadline-in-massachusetts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "https://decrypt.co/resources/what-is-qwen-guide-alibaba-ai-model-family",
+  "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion",
+  "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption",
+  "https://www.theblock.co/news/ecosystems/2026-11-29-leading-cryptography-researchers-launch-group-for-disclosing-cryptographic-breaks-447622",
+  "https://www.theblock.co/news/deals/2026-11-29-cz-backed-yzi-labs-sent-more-capital-to-robotics-startups-than-crypto-firms-over-the-last-two-years-447626",
+  "https://www.coindesk.com/policy/2026/11/28/russia-s-crypto-pivot-shows-sanctions-work-as-evasion-networks-evolve-latvia-fiu-says",
+  "https://www.coindesk.com/policy/2026/11/29/prediction-market-court-moves-will-take-some-time-state-of-crypto",
+  "https://cointelegraph.com/magazine/anthropic-lattice-breakthrough-report-but-many-rumors-wrong-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "https://cointelegraph.com/news/spacex-tesla-merger-could-come-as-early-as-year-end-wsj?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "https://www.coindesk.com/tech/2026/11/30/ripple-s-lending-system-wins-enough-votes-to-bring-interest-payments-to-xrp-ledger",
+  "https://www.coindesk.com/markets/2026/11/30/bitcoin-climbs-back-above-usd60-000-as-ai-rebound-lifts-asian-stocks",
+  "https://cointelegraph.com/news/buda-says-hacker-accessed-190k-customers-data-by-guessing-password?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "https://www.coindesk.com/markets/2026/11/30/u-s-jobs-strategy-exits-msci-nasdaq-extends-hours-crypto-week-ahead",
+  "https://cointelegraph.com/news/french-senate-approves-first-2027-budget-penalties-crypto-platforms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "https://cointelegraph.com/markets/btc-etf-near-6b-outflow-november-last-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "https://www.theblock.co/news/ecosystems/2026-11-30-layerzero-second-post-quantum-path-447648",
+  "https://www.coindesk.com/markets/2026/11/30/bitcoin-set-for-november-drop-as-stocks-rebound-options-traders-turn-to-puts",
+  "https://cointelegraph.com/news/yzi-labs-poured-more-capital-robotics-crypto-two-years?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "https://cointelegraph.com/markets/worst-november-three-things-know-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "https://decrypt.co/384239/lagging-governments-risk-becoming-part-of-the-threat-on-crypto-crime-rusi",
+  "https://decrypt.co/384236/what-happened-to-wlfi-trump-backed-token-halves-in-weekend-plunge",
+  "https://www.coindesk.com/daybook-us/2026/11/30/strategy-s-msci-index-exit-may-weigh-on-bitcoin-s-price",
+  "https://www.coindesk.com/tech/2026/11/30/live-news-tech-futures-rise-premarket-as-bitcoin-holds-near-usd59-000",
+  "https://cointelegraph.com/news/wlfi-crash-world-liberty-lending-dolomite?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "https://decrypt.co/384242/coinbase-ceo-says-bitcoin-has-probably-bottomed-as-it-heads-for-worst-month-since-2022",
+  "https://www.theblock.co/learn/defi/defi-basics-444901",
+  "https://www.coindesk.com/markets/2026/11/30/binance-s-emergency-fund-is-out-of-bitcoin-nine-months-after-buying-15-000-btc",
+  "https://cointelegraph.com/news/core-scientific-secures-1125b-credit-ai-data-center?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "https://cointelegraph.com/news/strategy-buy-1195-bitcoin-msci-index-removal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "https://cointelegraph.com/news/binance-launch-1000-hong-kong-tokenized-stocks-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "https://decrypt.co/384248/strategy-buys-71-5m-in-bitcoin-as-it-faces-removal-from-msci-stock-indexes",
+  "https://decrypt.co/384245/morning-minute-ai-encryption-panic-real-or-fud",
+  "https://www.theblock.co/news/business/2026-11-30-bitmine-adds-7640-eth-tom-lee-warns-ai-threats-speed-blockchain-shift-448095",
+  "https://www.theblock.co/news/ecosystems/2026-11-30-cryptographer-says-forthcoming-anthropic-result-does-not-appear-to-affect-bitcoin-or-ethereum-448079",
+  "https://www.theblock.co/news/business/2026-11-30-michael-saylor-strategy-buys-more-bitcoin-holdings-remain-underwater-447662",
+  "https://www.coindesk.com/opinion/2026/11/30/dats-are-attracting-activist-investors-here-s-what-shareholders-can-expect",
+  "https://www.coindesk.com/business/2026/11/30/malaysia-s-first-spot-bitcoin-etf-gives-retail-investors-a-shariah-compliant-way-to-buy-in",
+  "https://www.coindesk.com/business/2026/11/30/crypto-powers-daily-payments-across-latin-america-frequently-without-users-knowing",
+  "https://www.theblock.co/news/markets/2026-11-30-defi-development-sol-treasury-12-weeks-chad-448106"
  ],
  "x_last": {},
- "pool": [
-  {
-   "src": "Decrypt",
-   "title": "What Is Qwen? A Guide to Alibaba’s AI Model Family",
-   "link": "https://decrypt.co/resources/what-is-qwen-guide-alibaba-ai-model-family",
-   "ts": 1795968062.0
-  },
-  {
-   "src": "Decrypt",
-   "title": "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
-   "link": "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion",
-   "ts": 1795971662.0
-  },
-  {
-   "src": "CoinDesk",
-   "title": "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption",
-   "link": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption",
-   "ts": 1795976825.0
-  },
-  {
-   "src": "The Block",
-   "title": "Leading cryptography researchers launch group for disclosing cryptographic breaks",
-   "link": "https://www.theblock.co/news/ecosystems/2026-11-29-leading-cryptography-researchers-launch-group-for-disclosing-cryptographic-breaks-447622",
-   "ts": 1795981987.0
-  },
-  {
-   "src": "The Block",
-   "title": "CZ-backed YZi Labs sent more capital to robotics startups than crypto firms over the last two years",
-   "link": "https://www.theblock.co/news/deals/2026-11-29-cz-backed-yzi-labs-sent-more-capital-to-robotics-startups-than-crypto-firms-over-the-last-two-years-447626",
-   "ts": 1795987282.0
-  },
-  {
-   "src": "CoinDesk",
-   "title": "Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says",
-   "link": "https://www.coindesk.com/policy/2026/11/28/russia-s-crypto-pivot-shows-sanctions-work-as-evasion-networks-evolve-latvia-fiu-says",
-   "ts": 1795991820.0
-  },
-  {
-   "src": "CoinDesk",
-   "title": "Prediction market court moves will take some time: State of Crypto",
-   "link": "https://www.coindesk.com/policy/2026/11/29/prediction-market-court-moves-will-take-some-time-state-of-crypto",
-   "ts": 1795990964.0
-  },
-  {
-   "src": "Cointelegraph",
-   "title": "Anthropic lattice ‘breakthrough’ report, but many rumors ‘wrong’: Hodler’s Digest",
-   "link": "https://cointelegraph.com/magazine/anthropic-lattice-breakthrough-report-but-many-rumors-wrong-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "ts": 1795993847.0
-  },
-  {
-   "src": "Cointelegraph",
-   "title": "SpaceX, Tesla merger could come as early as year-end: WSJ",
-   "link": "https://cointelegraph.com/news/spacex-tesla-merger-could-come-as-early-as-year-end-wsj?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "ts": 1796007646.0
-  },
-  {
-   "src": "CoinDesk",
-   "title": "Ripple's lending system wins enough votes to bring interest payments to XRP Ledger",
-   "link": "https://www.coindesk.com/tech/2026/11/30/ripple-s-lending-system-wins-enough-votes-to-bring-interest-payments-to-xrp-ledger",
-   "ts": 1796015606.0
-  },
-  {
-   "src": "CoinDesk",
-   "title": "Bitcoin climbs back above $60,000 as AI rebound lifts Asian stocks",
-   "link": "https://www.coindesk.com/markets/2026/11/30/bitcoin-climbs-back-above-usd60-000-as-ai-rebound-lifts-asian-stocks",
-   "ts": 1796012123.0
-  },
-  {
-   "src": "Cointelegraph",
-   "title": "Buda says hacker accessed 190K customers’ data by guessing a password",
-   "link": "https://cointelegraph.com/news/buda-says-hacker-accessed-190k-customers-data-by-guessing-password?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "ts": 1796013894.0
-  },
-  {
-   "src": "CoinDesk",
-   "title": "U.S. jobs, Strategy exits MSCI, Nasdaq extends hours: Crypto Week Ahead",
-   "link": "https://www.coindesk.com/markets/2026/11/30/u-s-jobs-strategy-exits-msci-nasdaq-extends-hours-crypto-week-ahead",
-   "ts": 1796032786.0
-  },
-  {
-   "src": "Cointelegraph",
-   "title": "French Senate advances 2027 budget with higher proposed crypto fines",
-   "link": "https://cointelegraph.com/news/french-senate-approves-first-2027-budget-penalties-crypto-platforms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "ts": 1796032599.0
-  },
-  {
-   "src": "Cointelegraph",
-   "title": "Bitcoin ETFs near $6B in outflows before November’s final session",
-   "link": "https://cointelegraph.com/markets/btc-etf-near-6b-outflow-november-last-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "ts": 1796029796.0
-  },
-  {
-   "src": "The Block",
-   "title": "LayerZero developing hash-based prover to add second post-quantum path",
-   "link": "https://www.theblock.co/news/ecosystems/2026-11-30-layerzero-second-post-quantum-path-447648",
-   "ts": 1796030928.0
-  },
-  {
-   "src": "CoinDesk",
-   "title": "Bitcoin set for November drop as stocks rebound, options traders turn to puts",
-   "link": "https://www.coindesk.com/markets/2026/11/30/bitcoin-set-for-november-drop-as-stocks-rebound-options-traders-turn-to-puts",
-   "ts": 1796038200.0
-  },
-  {
-   "src": "Cointelegraph",
-   "title": "YZi Labs invested more in robotics than crypto in 2025 and 2026",
-   "link": "https://cointelegraph.com/news/yzi-labs-poured-more-capital-robotics-crypto-two-years?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "ts": 1796037399.0
-  },
-  {
-   "src": "Cointelegraph",
-   "title": "Worst November since 2018: Three things to know in Bitcoin this week",
-   "link": "https://cointelegraph.com/markets/worst-november-three-things-know-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "ts": 1796033997.0
-  },
-  {
-   "src": "Decrypt",
-   "title": "Lagging Governments Risk Becoming 'Part of the Threat' on Crypto Crime: RUSI",
-   "link": "https://decrypt.co/384239/lagging-governments-risk-becoming-part-of-the-threat-on-crypto-crime-rusi",
-   "ts": 1796038453.0
-  },
-  {
-   "src": "Decrypt",
-   "title": "What Happened to WLFI? Trump-Backed Token Halves in Weekend Plunge",
-   "link": "https://decrypt.co/384236/what-happened-to-wlfi-trump-backed-token-halves-in-weekend-plunge",
-   "ts": 1796034596.0
-  },
-  {
-   "src": "CoinDesk",
-   "title": "Strategy’s MSCI index exit may weigh on bitcoin’s price",
-   "link": "https://www.coindesk.com/daybook-us/2026/11/30/strategy-s-msci-index-exit-may-weigh-on-bitcoin-s-price",
-   "ts": 1796042267.0
-  },
-  {
-   "src": "CoinDesk",
-   "title": "Live updates: Bitcoin holding near $59,000, eyeing almost a 25% loss for November",
-   "link": "https://www.coindesk.com/tech/2026/11/30/live-news-tech-futures-rise-premarket-as-bitcoin-holds-near-usd59-000",
-   "ts": 1796040644.0
-  },
-  {
-   "src": "Cointelegraph",
-   "title": "WLFI crash puts World Liberty’s Dolomite borrowing under scrutiny",
-   "link": "https://cointelegraph.com/news/wlfi-crash-world-liberty-lending-dolomite?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "ts": 1796040174.0
-  },
-  {
-   "src": "Decrypt",
-   "title": "Coinbase CEO Says Bitcoin Has 'Probably' Bottomed as It Heads for Worst Month Since 2022",
-   "link": "https://decrypt.co/384242/coinbase-ceo-says-bitcoin-has-probably-bottomed-as-it-heads-for-worst-month-since-2022",
-   "ts": 1796042546.0
-  },
-  {
-   "src": "The Block",
-   "title": "DeFi Basics",
-   "link": "https://www.theblock.co/learn/defi/defi-basics-444901",
-   "ts": 1796042897.0
-  },
-  {
-   "src": "CoinDesk",
-   "title": "Binance's emergency fund is out of bitcoin, months after buying 15,000 BTC",
-   "link": "https://www.coindesk.com/markets/2026/11/30/binance-s-emergency-fund-is-out-of-bitcoin-nine-months-after-buying-15-000-btc",
-   "ts": 1796044294.0
-  },
-  {
-   "src": "Cointelegraph",
-   "title": "Core Scientific secures $1.125B loan for AI data center expansion",
-   "link": "https://cointelegraph.com/news/core-scientific-secures-1125b-credit-ai-data-center?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "ts": 1796046964.0
-  },
-  {
-   "src": "Cointelegraph",
-   "title": "Strategy buys 1,195 Bitcoin ahead of MSCI index removal",
-   "link": "https://cointelegraph.com/news/strategy-buy-1195-bitcoin-msci-index-removal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "ts": 1796044918.0
-  },
-  {
-   "src": "Cointelegraph",
-   "title": "Binance add trading in over 1,000 Hong Kong-listed stocks and ETFs",
-   "link": "https://cointelegraph.com/news/binance-launch-1000-hong-kong-tokenized-stocks-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "ts": 1796044030.0
-  },
-  {
-   "src": "Decrypt",
-   "title": "Strategy Buys $71.5M in Bitcoin as It Faces Removal From MSCI Stock Indexes",
-   "link": "https://decrypt.co/384248/strategy-buys-71-5m-in-bitcoin-as-it-faces-removal-from-msci-stock-indexes",
-   "ts": 1796045879.0
-  },
-  {
-   "src": "Decrypt",
-   "title": "Morning Minute: AI Encryption Panic—Real or FUD?",
-   "link": "https://decrypt.co/384245/morning-minute-ai-encryption-panic-real-or-fud",
-   "ts": 1796043945.0
-  },
-  {
-   "src": "The Block",
-   "title": "Bitmine adds 7,640 ETH as Tom Lee warns AI threats could speed blockchain shift",
-   "link": "https://www.theblock.co/news/business/2026-11-30-bitmine-adds-7640-eth-tom-lee-warns-ai-threats-speed-blockchain-shift-448095",
-   "ts": 1796050071.0
-  },
-  {
-   "src": "The Block",
-   "title": "Cryptographer says forthcoming Anthropic result does not appear to affect Bitcoin or Ethereum",
-   "link": "https://www.theblock.co/news/ecosystems/2026-11-30-cryptographer-says-forthcoming-anthropic-result-does-not-appear-to-affect-bitcoin-or-ethereum-448079",
-   "ts": 1796048285.0
-  },
-  {
-   "src": "The Block",
-   "title": "Michael Saylor’s Strategy adds another $71.5 million worth of bitcoin as paper losses remain in the billions",
-   "link": "https://www.theblock.co/news/business/2026-11-30-michael-saylor-strategy-buys-more-bitcoin-holdings-remain-underwater-447662",
-   "ts": 1796044178.0
-  }
- ],
- "last_sent": "2026-11-29"
+ "pool": [],
+ "last_sent": "2026-11-30"
 }
