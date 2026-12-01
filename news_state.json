@@ -511,6 +511,85 @@
   "https://www.theblock.co/news/markets/2026-12-01-bitcoin-flirts-with-60000-after-worst-month-since-june-2022-448213"
  ],
  "x_last": {},
- "pool": [],
+ "pool": [
+  {
+   "src": "CoinDesk",
+   "title": "WLFI surges as Trump-backed World Liberty Financial cuts ties with Dolomite lending pool",
+   "link": "https://www.coindesk.com/business/2026/12/01/wlfi-surges-as-trump-backed-world-liberty-financial-cuts-ties-with-dolomite-lending-pool",
+   "ts": 1796143853.0
+  },
+  {
+   "src": "CoinDesk",
+   "title": "Binance executive handled funds linked to drug traffickers after $4.3 billion U.S. settlement: Report",
+   "link": "https://www.coindesk.com/policy/2026/12/01/binance-executive-handled-funds-linked-to-drug-traffickers-after-usd4-3-billion-u-s-settlement",
+   "ts": 1796141879.0
+  },
+  {
+   "src": "CoinDesk",
+   "title": "Nvidia’s Huang pushes back on China spy concerns ahead of closed-door Congress meeting",
+   "link": "https://www.coindesk.com/policy/2026/12/01/nvidia-s-huang-pushes-back-on-china-spy-concerns-ahead-of-closed-door-congress-meeting",
+   "ts": 1796139483.0
+  },
+  {
+   "src": "CoinDesk",
+   "title": "Ripple’s dollar stablecoin overtakes Trump-linked equivalent, builds a $280 million lead",
+   "link": "https://www.coindesk.com/markets/2026/12/01/ripple-s-dollar-stablecoin-overtakes-trump-linked-equivalent-builds-a-usd280-million-lead",
+   "ts": 1796137578.0
+  },
+  {
+   "src": "Cointelegraph",
+   "title": "Nvidia CEO faces closed-door congressional panel over China security concerns",
+   "link": "https://cointelegraph.com/news/nvidia-ceo-faces-closed-door-congressional-panel-china-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": 1796145577.0
+  },
+  {
+   "src": "Cointelegraph",
+   "title": "Bitcoin stalls at $61.4K as Iran strike fears push oil to 2-week high",
+   "link": "https://cointelegraph.com/markets/bitcoin-stalls-614k-iran-strike-fears-push-oil-2-week-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": 1796144956.0
+  },
+  {
+   "src": "Decrypt",
+   "title": "Anthropic’s Cryptography Breakthrough Turns Out to Be More Theory Than Real Life",
+   "link": "https://decrypt.co/384358/anthropic-cryptography-breakthrough-academic-theory",
+   "ts": 1796144454.0
+  },
+  {
+   "src": "Decrypt",
+   "title": "Inside The Community Racing to Port GTA 6 to PC",
+   "link": "https://decrypt.co/384292/inside-the-community-racing-to-port-gta6-to-pc",
+   "ts": 1796142216.0
+  },
+  {
+   "src": "The Block",
+   "title": "52 Week Lows; Last Bidder Standing",
+   "link": "https://www.theblock.co/newsletters/data-and-insights/2026-12-01-52-week-lows-last-bidder-standing-448193",
+   "ts": 1796144084.0
+  },
+  {
+   "src": "The Block",
+   "title": "World Liberty Financial clears remaining Dolomite loan debt as WLFI token rebounds 33%",
+   "link": "https://www.theblock.co/news/markets/2026-12-01-world-liberty-financial-clears-dolomite-loan-debt-wlfi-token-rebounds-448257",
+   "ts": 1796143547.0
+  },
+  {
+   "src": "The Block",
+   "title": "Fidelity confirms Hyperliquid Fund trust filing, stays quiet on spot HYPE ETF plans",
+   "link": "https://www.theblock.co/news/markets/2026-12-01-fidelity-confirms-hyperliquid-fund-trust-filing-quiet-spot-hype-etf-plans-448272",
+   "ts": 1796142559.0
+  },
+  {
+   "src": "The Block",
+   "title": "Democrats Horsford and Gottheimer see a path to reviving the Clarity Act in 2027",
+   "link": "https://www.theblock.co/news/regulation/2026-12-01-democrats-horsford-gottheimer-reviving-clarity-act-2027-448271",
+   "ts": 1796141621.0
+  },
+  {
+   "src": "The Block",
+   "title": "Uphold acquires Germany’s DLT Finance to expand tokenized securities in Europe",
+   "link": "https://www.theblock.co/news/business/2026-12-01-uphold-acquires-dlt-finance-tokenized-securities-europe-448261",
+   "ts": 1796139842.0
+  }
+ ],
  "last_sent": "2026-12-01"
 }
