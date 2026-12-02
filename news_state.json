@@ -508,340 +508,75 @@
   "https://www.theblock.co/news/web3/2026-12-01-fireblocks-quantum-safe-bitcoin-transactions-cheap-as-coffee-446110",
   "https://www.theblock.co/news/defi/2026-12-01-symbiotic-launches-merkle-adapter-446830",
   "https://www.theblock.co/news/ecosystems/2026-12-01-a-complete-nothingburger-anthropic-releases-lattice-cryptography-research-says-findings-pose-no-practical-threat-today-448218",
-  "https://www.theblock.co/news/markets/2026-12-01-bitcoin-flirts-with-60000-after-worst-month-since-june-2022-448213"
+  "https://www.theblock.co/news/markets/2026-12-01-bitcoin-flirts-with-60000-after-worst-month-since-june-2022-448213",
+  "https://www.coindesk.com/business/2026/12/01/wlfi-surges-as-trump-backed-world-liberty-financial-cuts-ties-with-dolomite-lending-pool",
+  "https://www.coindesk.com/policy/2026/12/01/binance-executive-handled-funds-linked-to-drug-traffickers-after-usd4-3-billion-u-s-settlement",
+  "https://www.coindesk.com/policy/2026/12/01/nvidia-s-huang-pushes-back-on-china-spy-concerns-ahead-of-closed-door-congress-meeting",
+  "https://www.coindesk.com/markets/2026/12/01/ripple-s-dollar-stablecoin-overtakes-trump-linked-equivalent-builds-a-usd280-million-lead",
+  "https://cointelegraph.com/news/nvidia-ceo-faces-closed-door-congressional-panel-china-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "https://cointelegraph.com/markets/bitcoin-stalls-614k-iran-strike-fears-push-oil-2-week-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "https://decrypt.co/384358/anthropic-cryptography-breakthrough-academic-theory",
+  "https://decrypt.co/384292/inside-the-community-racing-to-port-gta6-to-pc",
+  "https://www.theblock.co/newsletters/data-and-insights/2026-12-01-52-week-lows-last-bidder-standing-448193",
+  "https://www.theblock.co/news/markets/2026-12-01-world-liberty-financial-clears-dolomite-loan-debt-wlfi-token-rebounds-448257",
+  "https://www.theblock.co/news/markets/2026-12-01-fidelity-confirms-hyperliquid-fund-trust-filing-quiet-spot-hype-etf-plans-448272",
+  "https://www.theblock.co/news/regulation/2026-12-01-democrats-horsford-gottheimer-reviving-clarity-act-2027-448271",
+  "https://www.theblock.co/news/business/2026-12-01-uphold-acquires-dlt-finance-tokenized-securities-europe-448261",
+  "https://cointelegraph.com/news/cypherpunk-zcash-mining-tennessee-8m-data-center-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "https://decrypt.co/384367/canada-detects-ai-powered-cyberattacks-government-networks",
+  "https://decrypt.co/384364/nvidia-frontier-ai-race-nemotron-4-open-models",
+  "https://www.theblock.co/news/ecosystems/2026-12-01-coinbase-bitget-anthropic-quantum-research-post-quantum-448317",
+  "https://www.theblock.co/news/regulation/2026-12-01-binance-dusts-thousands-bitcoin-addresses-court-orders-tied-6-4-billion-hack-448314",
+  "https://cointelegraph.com/news/cftcs-new-commissioner-picks-mean-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "https://decrypt.co/384382/amazon-unveils-ergo-massive-open-ai-model-agentic-coding",
+  "https://decrypt.co/384379/nvidia-jensen-huang-congress-didnt-believe-alice-huang-was-chinese-spy",
+  "https://decrypt.co/384377/binance-executive-moved-money-drug-traffickers-nyt",
+  "https://decrypt.co/384360/anthropic-break-cryptography-why-nobody-panicking",
+  "https://www.theblock.co/news/regulation/2026-12-01-senate-panel-advances-trump-sec-nominees-johnson-levine-full-senate-vote-448324",
+  "https://www.coindesk.com/policy/2026/12/01/u-s-senate-committee-signs-off-on-trump-s-sec-picks-on-way-to-final-confirmation",
+  "https://cointelegraph.com/news/warren-buffett-billionaire-investor-dies-at-96?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "https://cointelegraph.com/news/feds-bowman-warns-stablecoin-rules-may-miss-genius-act-start-date?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "https://cointelegraph.com/news/binance-admits-delay-firing-executive-suspicious-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "https://decrypt.co/384375/openai-wants-limit-how-much-smarter-ai-than-humans",
+  "https://cointelegraph.com/news/amazon-enters-open-weight-ai-race-with-first-frontier-model-ergo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "https://www.theblock.co/newsletters/the-funding/2026-12-01-tether-ceo-paolo-ardoino-20-billion-investment-portfolio-whats-next-447630",
+  "https://www.coindesk.com/markets/2026/12/02/binance-serves-north-korean-hackers-a-court-order-via-23-444-tiny-bitcoin-payments",
+  "https://www.coindesk.com/markets/2026/12/02/hedge-funds-have-dumped-their-bitcoin-shorts-and-its-not-necessarily-bullish",
+  "https://www.coindesk.com/markets/2026/12/02/bitcoin-whipsaws-around-usd60-000-as-nvidia-scrutiny-stalls-the-ai-rebound",
+  "https://www.coindesk.com/tech/2026/12/02/ripple-and-xrp-ledger-validators-pause-lending-launch-after-last-minute-checks",
+  "https://cointelegraph.com/news/new-york-judge-bars-kalshi-from-offering-sports-contracts-to-under-21s?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "https://www.theblock.co/news/regulation/2026-12-02-us-occ-world-liberty-usd1-stablecoin-depegging-dolomite-448986",
+  "https://www.theblock.co/newsletters/the-daily/2026-12-02-bitcoin-etfs-record-6-2-billion-outflows-november-fidelity-hyperliquid-fund-trust-more-crypto-news-448336",
+  "https://www.coindesk.com/markets/2026/12/02/world-s-second-largest-perp-dex-opens-registrations-for-its-var-token-airdrop",
+  "https://www.coindesk.com/markets/2026/12/02/kalshi-to-stop-taking-sports-bets-from-new-yorkers-under-21",
+  "https://cointelegraph.com/news/fireblocks-signature-cuts-quantum-safe-bitcoin-computing-costs-95?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "https://cointelegraph.com/markets/btc-etf-outflow-streak-near-record-25-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "https://www.theblock.co/news/regulation/2026-12-02-new-york-court-adopts-kalshi-age-limit-448999",
+  "https://www.theblock.co/news/business/2026-12-02-amc-ceo-adam-aron-targets-robinhood-new-sec-letter-448992",
+  "https://www.coindesk.com/daybook-us/2026/12/02/bitcoin-hobbled-as-u-s-10-year-yield-tops-5-nasdaq-nvidia-stabilize",
+  "https://www.coindesk.com/business/2026/12/02/russia-s-top-stock-exchange-logs-only-50-crypto-trades-on-day-one",
+  "https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades",
+  "https://www.coindesk.com/markets/2026/12/02/amazon-releases-free-coding-ai-tool-ergo-that-takes-on-anthropic-a-company-it-backs",
+  "https://cointelegraph.com/news/french-crypto-adoption-amf-study-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "https://cointelegraph.com/news/dutch-police-sentenced-six-months-stealing-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "https://cointelegraph.com/markets/bitcoin-spot-trading-volume-surged-46-november-cryptoquant?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "https://cointelegraph.com/news/occ-trump-usd1-world-liberty-scrutiny?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "https://decrypt.co/384410/fbi-warns-fake-european-vcs-are-luring-us-startups-into-crypto-scams",
+  "https://decrypt.co/384406/occ-to-look-into-world-libertys-usd1-depeg-comptroller-tells-congress",
+  "https://www.theblock.co/news/regulation/2026-12-02-fdic-chair-says-insurance-fund-should-not-cover-uninsured-stablecoin-issuing-bank-failures-449003",
+  "https://www.coindesk.com/news-analysis/2026/12/01/why-crypto-companies-are-rushing-to-get-national-bank-status",
+  "https://www.coindesk.com/business/2026/12/02/alpaca-s-finra-approval-could-bring-tokenized-stocks-to-hundreds-of-brokers-and-fintechs",
+  "https://www.coindesk.com/markets/2026/12/02/trump-linked-usd1-s-administrator-moves-usd28-million-out-of-binance-hacker-s-wallet",
+  "https://www.coindesk.com/tech/2026/12/02/live-updates-bitcoin-holding-near-usd60-000-with-interest-rates-back-on-the-rise",
+  "https://cointelegraph.com/features/exclusive-how-thorchain-reopened-ether-trading-after-bybit-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "https://cointelegraph.com/magazine/bitcoin-just-touched-the-price-level-to-go-long-again-kaizens-brian-jung?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "https://decrypt.co/384414/morning-minute-amazon-and-google-release-open-sourced-frontier-ai-on-the-same-day",
+  "https://www.theblock.co/news/regulation/2026-12-02-fbi-warns-fake-european-vcs-are-targeting-us-startups-in-crypto-theft-scheme-449026",
+  "https://www.theblock.co/learn/campus/nfts-and-gaming-explained-445490",
+  "https://www.theblock.co/news/business/2026-12-02-stonex-raises-hut-8-price-target-183-on-7-2-billion-ai-data-center-lease-449025",
+  "https://www.theblock.co/news/markets/2026-12-02-bitcoin-could-trade-between-60000-and-90000-in-2027-coinshares-says-as-analysts-flag-recovery-hurdles-449016"
  ],
  "x_last": {},
- "pool": [
-  {
-   "src": "CoinDesk",
-   "title": "WLFI surges as Trump-backed World Liberty Financial cuts ties with Dolomite lending pool",
-   "link": "https://www.coindesk.com/business/2026/12/01/wlfi-surges-as-trump-backed-world-liberty-financial-cuts-ties-with-dolomite-lending-pool",
-   "ts": 1796143853.0
-  },
-  {
-   "src": "CoinDesk",
-   "title": "Binance executive handled funds linked to drug traffickers after $4.3 billion U.S. settlement: Report",
-   "link": "https://www.coindesk.com/policy/2026/12/01/binance-executive-handled-funds-linked-to-drug-traffickers-after-usd4-3-billion-u-s-settlement",
-   "ts": 1796141879.0
-  },
-  {
-   "src": "CoinDesk",
-   "title": "Nvidia’s Huang pushes back on China spy concerns ahead of closed-door Congress meeting",
-   "link": "https://www.coindesk.com/policy/2026/12/01/nvidia-s-huang-pushes-back-on-china-spy-concerns-ahead-of-closed-door-congress-meeting",
-   "ts": 1796139483.0
-  },
-  {
-   "src": "CoinDesk",
-   "title": "Ripple’s dollar stablecoin overtakes Trump-linked equivalent, builds a $280 million lead",
-   "link": "https://www.coindesk.com/markets/2026/12/01/ripple-s-dollar-stablecoin-overtakes-trump-linked-equivalent-builds-a-usd280-million-lead",
-   "ts": 1796137578.0
-  },
-  {
-   "src": "Cointelegraph",
-   "title": "Nvidia CEO faces closed-door congressional panel over China security concerns",
-   "link": "https://cointelegraph.com/news/nvidia-ceo-faces-closed-door-congressional-panel-china-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "ts": 1796145577.0
-  },
-  {
-   "src": "Cointelegraph",
-   "title": "Bitcoin stalls at $61.4K as Iran strike fears push oil to 2-week high",
-   "link": "https://cointelegraph.com/markets/bitcoin-stalls-614k-iran-strike-fears-push-oil-2-week-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "ts": 1796144956.0
-  },
-  {
-   "src": "Decrypt",
-   "title": "Anthropic’s Cryptography Breakthrough Turns Out to Be More Theory Than Real Life",
-   "link": "https://decrypt.co/384358/anthropic-cryptography-breakthrough-academic-theory",
-   "ts": 1796144454.0
-  },
-  {
-   "src": "Decrypt",
-   "title": "Inside The Community Racing to Port GTA 6 to PC",
-   "link": "https://decrypt.co/384292/inside-the-community-racing-to-port-gta6-to-pc",
-   "ts": 1796142216.0
-  },
-  {
-   "src": "The Block",
-   "title": "52 Week Lows; Last Bidder Standing",
-   "link": "https://www.theblock.co/newsletters/data-and-insights/2026-12-01-52-week-lows-last-bidder-standing-448193",
-   "ts": 1796144084.0
-  },
-  {
-   "src": "The Block",
-   "title": "World Liberty Financial clears remaining Dolomite loan debt as WLFI token rebounds 33%",
-   "link": "https://www.theblock.co/news/markets/2026-12-01-world-liberty-financial-clears-dolomite-loan-debt-wlfi-token-rebounds-448257",
-   "ts": 1796143547.0
-  },
-  {
-   "src": "The Block",
-   "title": "Fidelity confirms Hyperliquid Fund trust filing, stays quiet on spot HYPE ETF plans",
-   "link": "https://www.theblock.co/news/markets/2026-12-01-fidelity-confirms-hyperliquid-fund-trust-filing-quiet-spot-hype-etf-plans-448272",
-   "ts": 1796142559.0
-  },
-  {
-   "src": "The Block",
-   "title": "Democrats Horsford and Gottheimer see a path to reviving the Clarity Act in 2027",
-   "link": "https://www.theblock.co/news/regulation/2026-12-01-democrats-horsford-gottheimer-reviving-clarity-act-2027-448271",
-   "ts": 1796141621.0
-  },
-  {
-   "src": "The Block",
-   "title": "Uphold acquires Germany’s DLT Finance to expand tokenized securities in Europe",
-   "link": "https://www.theblock.co/news/business/2026-12-01-uphold-acquires-dlt-finance-tokenized-securities-europe-448261",
-   "ts": 1796139842.0
-  },
-  {
-   "src": "Cointelegraph",
-   "title": "Cypherpunk brings Zcash mining home with $8M data center deal",
-   "link": "https://cointelegraph.com/news/cypherpunk-zcash-mining-tennessee-8m-data-center-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "ts": 1796153208.0
-  },
-  {
-   "src": "Decrypt",
-   "title": "Canada Detects Suspected AI-Powered Cyberattacks on Government Networks, Confirms Data Theft",
-   "link": "https://decrypt.co/384367/canada-detects-ai-powered-cyberattacks-government-networks",
-   "ts": 1796153763.0
-  },
-  {
-   "src": "Decrypt",
-   "title": "Nvidia Takes Aim at the Frontier AI Race With Nemotron 4 Open Models",
-   "link": "https://decrypt.co/384364/nvidia-frontier-ai-race-nemotron-4-open-models",
-   "ts": 1796148411.0
-  },
-  {
-   "src": "The Block",
-   "title": "Coinbase, Bitget and more react to Anthropic’s quantum research, urge crypto industry to keep testing cryptographic defenses",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-01-coinbase-bitget-anthropic-quantum-research-post-quantum-448317",
-   "ts": 1796153880.0
-  },
-  {
-   "src": "The Block",
-   "title": "Binance dusts thousands of bitcoin addresses with court orders tied to $6.4 billion hack",
-   "link": "https://www.theblock.co/news/regulation/2026-12-01-binance-dusts-thousands-bitcoin-addresses-court-orders-tied-6-4-billion-hack-448314",
-   "ts": 1796151001.0
-  },
-  {
-   "src": "Cointelegraph",
-   "title": "New CFTC picks, old hurdles: Can bipartisan leadership deliver for crypto?",
-   "link": "https://cointelegraph.com/news/cftcs-new-commissioner-picks-mean-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "ts": 1796156600.0
-  },
-  {
-   "src": "Decrypt",
-   "title": "Amazon Unveils Ergo, a Massive Open AI Model for Agentic Coding",
-   "link": "https://decrypt.co/384382/amazon-unveils-ergo-massive-open-ai-model-agentic-coding",
-   "ts": 1796161563.0
-  },
-  {
-   "src": "Decrypt",
-   "title": "Nvidia’s Jensen Huang Tells Congress He Didn’t Believe Alice Huang Was a Chinese Spy",
-   "link": "https://decrypt.co/384379/nvidia-jensen-huang-congress-didnt-believe-alice-huang-was-chinese-spy",
-   "ts": 1796158645.0
-  },
-  {
-   "src": "Decrypt",
-   "title": "Binance Kept an Executive Who Moved Money Linked to Drug Traffickers for Over a Year: NYT",
-   "link": "https://decrypt.co/384377/binance-executive-moved-money-drug-traffickers-nyt",
-   "ts": 1796157363.0
-  },
-  {
-   "src": "Decrypt",
-   "title": "Anthropic Found a Way to Break Cryptography. Here’s Why Nobody’s Panicking",
-   "link": "https://decrypt.co/384360/anthropic-break-cryptography-why-nobody-panicking",
-   "ts": 1796156162.0
-  },
-  {
-   "src": "The Block",
-   "title": "Senate panel advances Trump’s SEC nominees Johnson and Levine to full Senate vote",
-   "link": "https://www.theblock.co/news/regulation/2026-12-01-senate-panel-advances-trump-sec-nominees-johnson-levine-full-senate-vote-448324",
-   "ts": 1796157163.0
-  },
-  {
-   "src": "CoinDesk",
-   "title": "U.S. Senate committee signs off on Trump's SEC picks on way to final confirmation",
-   "link": "https://www.coindesk.com/policy/2026/12/01/u-s-senate-committee-signs-off-on-trump-s-sec-picks-on-way-to-final-confirmation",
-   "ts": 1796163702.0
-  },
-  {
-   "src": "Cointelegraph",
-   "title": "Warren Buffett, billionaire investor and Berkshire icon, dies at 96",
-   "link": "https://cointelegraph.com/news/warren-buffett-billionaire-investor-dies-at-96?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "ts": 1796167413.0
-  },
-  {
-   "src": "Cointelegraph",
-   "title": "Fed’s Bowman warns stablecoin rules may miss GENIUS Act start date",
-   "link": "https://cointelegraph.com/news/feds-bowman-warns-stablecoin-rules-may-miss-genius-act-start-date?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "ts": 1796163941.0
-  },
-  {
-   "src": "Cointelegraph",
-   "title": "Binance admits delay in firing executive over suspicious transfers",
-   "link": "https://cointelegraph.com/news/binance-admits-delay-firing-executive-suspicious-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "ts": 1796163181.0
-  },
-  {
-   "src": "Decrypt",
-   "title": "OpenAI Wants to Limit How Much Smarter AI Can Get Than Humans",
-   "link": "https://decrypt.co/384375/openai-wants-limit-how-much-smarter-ai-than-humans",
-   "ts": 1796164563.0
-  },
-  {
-   "src": "Cointelegraph",
-   "title": "Amazon enters open-weight AI race with first frontier model, Ergo",
-   "link": "https://cointelegraph.com/news/amazon-enters-open-weight-ai-race-with-first-frontier-model-ergo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "ts": 1796175779.0
-  },
-  {
-   "src": "The Block",
-   "title": "Paolo Ardoino on Tether’s $20 billion-plus investment portfolio and what’s next",
-   "link": "https://www.theblock.co/newsletters/the-funding/2026-12-01-tether-ceo-paolo-ardoino-20-billion-investment-portfolio-whats-next-447630",
-   "ts": 1796177957.0
-  },
-  {
-   "src": "CoinDesk",
-   "title": "Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments",
-   "link": "https://www.coindesk.com/markets/2026/12/02/binance-serves-north-korean-hackers-a-court-order-via-23-444-tiny-bitcoin-payments",
-   "ts": 1796194997.0
-  },
-  {
-   "src": "CoinDesk",
-   "title": "Hedge funds have dumped their bitcoin shorts and its not necessarily bullish",
-   "link": "https://www.coindesk.com/markets/2026/12/02/hedge-funds-have-dumped-their-bitcoin-shorts-and-its-not-necessarily-bullish",
-   "ts": 1796188617.0
-  },
-  {
-   "src": "CoinDesk",
-   "title": "Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound",
-   "link": "https://www.coindesk.com/markets/2026/12/02/bitcoin-whipsaws-around-usd60-000-as-nvidia-scrutiny-stalls-the-ai-rebound",
-   "ts": 1796186970.0
-  },
-  {
-   "src": "CoinDesk",
-   "title": "Ripple and XRP Ledger validators pause lending launch after last-minute checks",
-   "link": "https://www.coindesk.com/tech/2026/12/02/ripple-and-xrp-ledger-validators-pause-lending-launch-after-last-minute-checks",
-   "ts": 1796186353.0
-  },
-  {
-   "src": "Cointelegraph",
-   "title": "New York judge bars Kalshi from offering sports contracts to under-21s",
-   "link": "https://cointelegraph.com/news/new-york-judge-bars-kalshi-from-offering-sports-contracts-to-under-21s?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "ts": 1796187454.0
-  },
-  {
-   "src": "The Block",
-   "title": "US OCC will examine World Liberty Financial’s USD1 stablecoin following depegging and Dolomite concerns, Comptroller Gould says",
-   "link": "https://www.theblock.co/news/regulation/2026-12-02-us-occ-world-liberty-usd1-stablecoin-depegging-dolomite-448986",
-   "ts": 1796195140.0
-  },
-  {
-   "src": "The Block",
-   "title": "Bitcoin ETFs bleed record $6.2 billion in November, Fidelity confirms Hyperliquid Fund trust, and more",
-   "link": "https://www.theblock.co/newsletters/the-daily/2026-12-02-bitcoin-etfs-record-6-2-billion-outflows-november-fidelity-hyperliquid-fund-trust-more-crypto-news-448336",
-   "ts": 1796188260.0
-  },
-  {
-   "src": "CoinDesk",
-   "title": "World’s second-largest Perp DEX opens registrations for its VAR token airdrop",
-   "link": "https://www.coindesk.com/markets/2026/12/02/world-s-second-largest-perp-dex-opens-registrations-for-its-var-token-airdrop",
-   "ts": 1796199275.0
-  },
-  {
-   "src": "CoinDesk",
-   "title": "Kalshi to stop taking sports bets from New Yorkers under 21",
-   "link": "https://www.coindesk.com/markets/2026/12/02/kalshi-to-stop-taking-sports-bets-from-new-yorkers-under-21",
-   "ts": 1796195627.0
-  },
-  {
-   "src": "Cointelegraph",
-   "title": "Fireblocks claims 95% cut in quantum-safe Bitcoin computing costs",
-   "link": "https://cointelegraph.com/news/fireblocks-signature-cuts-quantum-safe-bitcoin-computing-costs-95?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "ts": 1796205107.0
-  },
-  {
-   "src": "Cointelegraph",
-   "title": "Bitcoin ETF outflow streak nears record as holders face 25% losses",
-   "link": "https://cointelegraph.com/markets/btc-etf-outflow-streak-near-record-25-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "ts": 1796200329.0
-  },
-  {
-   "src": "The Block",
-   "title": "New York court adopts Kalshi’s proposal limiting sports prediction markets to users 21 and older",
-   "link": "https://www.theblock.co/news/regulation/2026-12-02-new-york-court-adopts-kalshi-age-limit-448999",
-   "ts": 1796206878.0
-  },
-  {
-   "src": "The Block",
-   "title": "‘I am not going away’: AMC CEO Adam Aron targets Robinhood with new SEC letter regarding tokenized stocks",
-   "link": "https://www.theblock.co/news/business/2026-12-02-amc-ceo-adam-aron-targets-robinhood-new-sec-letter-448992",
-   "ts": 1796201471.0
-  },
-  {
-   "src": "CoinDesk",
-   "title": "Bitcoin hobbled as U.S. 10-year yield tops 5%, Nasdaq, Nvidia stabilize",
-   "link": "https://www.coindesk.com/daybook-us/2026/12/02/bitcoin-hobbled-as-u-s-10-year-yield-tops-5-nasdaq-nvidia-stabilize",
-   "ts": 1796214833.0
-  },
-  {
-   "src": "CoinDesk",
-   "title": "Russia's top stock exchange logs only 50 crypto trades on first day",
-   "link": "https://www.coindesk.com/business/2026/12/02/russia-s-top-stock-exchange-logs-only-50-crypto-trades-on-day-one",
-   "ts": 1796213361.0
-  },
-  {
-   "src": "CoinDesk",
-   "title": "Spot bitcoin ETF outflow streak hits 10 days as price rebound fades",
-   "link": "https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades",
-   "ts": 1796211951.0
-  },
-  {
-   "src": "CoinDesk",
-   "title": "Amazon releases free coding AI tool Ergo that takes on Anthropic, a company it backs",
-   "link": "https://www.coindesk.com/markets/2026/12/02/amazon-releases-free-coding-ai-tool-ergo-that-takes-on-anthropic-a-company-it-backs",
-   "ts": 1796210558.0
-  },
-  {
-   "src": "Cointelegraph",
-   "title": "At least a fifth of French adults have dabbled in crypto, AMF finds",
-   "link": "https://cointelegraph.com/news/french-crypto-adoption-amf-study-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "ts": 1796215106.0
-  },
-  {
-   "src": "Cointelegraph",
-   "title": "Dutch cop jailed for stealing crypto using police records",
-   "link": "https://cointelegraph.com/news/dutch-police-sentenced-six-months-stealing-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "ts": 1796213587.0
-  },
-  {
-   "src": "Cointelegraph",
-   "title": "Bitcoin spot trading volume surged up to 46% in November: CryptoQuant data",
-   "link": "https://cointelegraph.com/markets/bitcoin-spot-trading-volume-surged-46-november-cryptoquant?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "ts": 1796209555.0
-  },
-  {
-   "src": "Cointelegraph",
-   "title": "Trump-backed World Liberty faces OCC review over USD1 depeg",
-   "link": "https://cointelegraph.com/news/occ-trump-usd1-world-liberty-scrutiny?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "ts": 1796207543.0
-  },
-  {
-   "src": "Decrypt",
-   "title": "FBI Warns Fake European VCs Are Luring US Startups Into Crypto Scams",
-   "link": "https://decrypt.co/384410/fbi-warns-fake-european-vcs-are-luring-us-startups-into-crypto-scams",
-   "ts": 1796212608.0
-  },
-  {
-   "src": "Decrypt",
-   "title": "OCC to 'Look Into' World Liberty's USD1 Depeg, Comptroller Tells Congress",
-   "link": "https://decrypt.co/384406/occ-to-look-into-world-libertys-usd1-depeg-comptroller-tells-congress",
-   "ts": 1796208795.0
-  },
-  {
-   "src": "The Block",
-   "title": "FDIC chair says insurance fund should not cover uninsured stablecoin-issuing bank failures",
-   "link": "https://www.theblock.co/news/regulation/2026-12-02-fdic-chair-says-insurance-fund-should-not-cover-uninsured-stablecoin-issuing-bank-failures-449003",
-   "ts": 1796207846.0
-  }
- ],
- "last_sent": "2026-12-01"
+ "pool": [],
+ "last_sent": "2026-12-02"
 }
