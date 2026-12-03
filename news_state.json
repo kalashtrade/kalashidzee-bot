@@ -657,6 +657,79 @@
   "https://www.theblock.co/news/defi/2026-12-03-lido-lend-checks-stolen-crypto-collateral-449643"
  ],
  "x_last": {},
- "pool": [],
+ "pool": [
+  {
+   "src": "CoinDesk",
+   "title": "CFTC proposes new protections for retail investors as it embraces prediction markets",
+   "link": "https://www.coindesk.com/policy/2026/12/03/cftc-proposes-new-protections-for-retail-investors-as-it-embraces-prediction-markets",
+   "ts": 1796322457.0
+  },
+  {
+   "src": "CoinDesk",
+   "title": "Bitcoin slid on a cryptography warning that never said which systems were at risk",
+   "link": "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk",
+   "ts": 1796317418.0
+  },
+  {
+   "src": "Cointelegraph",
+   "title": "Trump Media reveals Bitcoin loan terms as sell-off pressures collateral",
+   "link": "https://cointelegraph.com/news/trump-media-reveals-bitcoin-backed-loan-terms-as-btc-plunges-12?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": 1796321217.0
+  },
+  {
+   "src": "Cointelegraph",
+   "title": "Who gets paid when stablecoins reach Jamaica?",
+   "link": "https://cointelegraph.com/news/who-gets-paid-when-stablecoins-reach-jamaica?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": 1796318509.0
+  },
+  {
+   "src": "Cointelegraph",
+   "title": "Bitcoin bounces 8% from $50.7K low as analyst lays out key support levels",
+   "link": "https://cointelegraph.com/markets/bitcoin-bounces-50k-analyst-lays-out-key-support-levels?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": 1796316883.0
+  },
+  {
+   "src": "Decrypt",
+   "title": "What Is Lattice-Based Cryptography? Inside Post-Quantum Security",
+   "link": "https://decrypt.co/resources/what-is-lattice-based-cryptography-inside-post-quantum-security",
+   "ts": 1796322962.0
+  },
+  {
+   "src": "Decrypt",
+   "title": "Satoshi-Era Bitcoin Stirs: Oldest-Ever Dormant Coins Move as Market Panics",
+   "link": "https://decrypt.co/384507/satoshi-era-bitcoin-stirs-oldest-ever-dormant-coins-move",
+   "ts": 1796321094.0
+  },
+  {
+   "src": "Decrypt",
+   "title": "Bitcoin Crashes to Two-Year Low: It’s Not Just AI and Quantum Fears",
+   "link": "https://decrypt.co/384492/bitcoin-price-crashes-two-year-low-ai-quantum-fears",
+   "ts": 1796317127.0
+  },
+  {
+   "src": "Decrypt",
+   "title": "This Week, Crypto Remembered What Its Name Means",
+   "link": "https://decrypt.co/384485/this-week-crypto-remembered-what-its-name-means",
+   "ts": 1796315462.0
+  },
+  {
+   "src": "The Block",
+   "title": "‘No need to panic’: CZ, Saylor and crypto leaders push back against post-quantum fears as bitcoin tumbles",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-03-cz-saylor-crypto-leaders-push-back-post-quantum-fears-bitcoin-449700",
+   "ts": 1796320590.0
+  },
+  {
+   "src": "The Block",
+   "title": "SEC Chair Atkins signals broader tokenized securities rulemaking in coming months",
+   "link": "https://www.theblock.co/news/regulation/2026-12-03-sec-chair-atkins-signals-broader-tokenized-securities-rulemaking-in-coming-months-449709",
+   "ts": 1796320249.0
+  },
+  {
+   "src": "The Block",
+   "title": "StarkWare pitches quantum-resistant ‘vault’ to replace Ethereum as Starknet’s settlement layer",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-03-starkware-pitches-quantum-resistant-vault-replace-ethereum-starknets-settlement-layer-449655",
+   "ts": 1796315400.0
+  }
+ ],
  "last_sent": "2026-12-03"
 }
