@@ -835,6 +835,78 @@
    "title": "CryptoQuant warns of $50,000 bitcoin, OCC plans to examine World Liberty’s USD1, and more",
    "link": "https://www.theblock.co/newsletters/the-daily/2026-12-03-cryptoquant-50000-bitcoin-occ-world-liberty-usd1-more-crypto-news-449566",
    "ts": 1796276400.0
+  },
+  {
+   "src": "CoinDesk",
+   "title": "U.S. government urges faster move to quantum-resistant encryption, bitcoin crashes to $52,000",
+   "link": "https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000",
+   "ts": 1796293654.0
+  },
+  {
+   "src": "CoinDesk",
+   "title": "Live updates: Bitcoin nosedives below $53,000 as U.S. issues quantum warning",
+   "link": "https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto",
+   "ts": 1796292049.0
+  },
+  {
+   "src": "CoinDesk",
+   "title": "Four wallets dormant for 17 years move 50 BTC each after NSA quantum alert",
+   "link": "https://www.coindesk.com/markets/2026/12/03/four-satoshi-era-wallets-move-50-btc-each-after-nearly-17-years",
+   "ts": 1796288187.0
+  },
+  {
+   "src": "Cointelegraph",
+   "title": "Anthropic, Google, Microsoft join US push for post-quantum cryptography",
+   "link": "https://cointelegraph.com/news/anthropic-google-microsoft-back-quantum-resistant-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": 1796289198.0
+  },
+  {
+   "src": "Cointelegraph",
+   "title": "Bitcoin breaks below $56K after NSA urges quantum security upgrade",
+   "link": "https://cointelegraph.com/markets/bitcoin-price-drops-56-us-fuels-crypto-quantum-security-nerves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": 1796286063.0
+  },
+  {
+   "src": "Cointelegraph",
+   "title": "EXCLUSIVE: How THORChain reopened Ether trading after the $1.5B Bybit hack",
+   "link": "https://cointelegraph.com/magazine/exclusive-how-thorchain-reopened-ether-trading-after-bybit-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": 1796223600.0
+  },
+  {
+   "src": "Decrypt",
+   "title": "Algorand Rallies Double-Digits as Fears of AI Threat to Encryption Rattle Crypto",
+   "link": "https://decrypt.co/384463/algorand-rallies-double-digits-as-fears-of-ai-threat-to-encryption-rattle-crypto",
+   "ts": 1796296300.0
+  },
+  {
+   "src": "Decrypt",
+   "title": "Bitcoin Plunges Double Digits as Big Tech Urges Switch to Post-Quantum Cryptography",
+   "link": "https://decrypt.co/384455/bitcoin-plunges-double-digits-as-big-tech-urges-switch-to-post-quantum-cryptography",
+   "ts": 1796292742.0
+  },
+  {
+   "src": "Decrypt",
+   "title": "'You Did This to Yourself': Four Brits Charged Over LA-Area Crypto Kidnapping",
+   "link": "https://decrypt.co/384452/you-did-this-to-yourself-four-brits-charged-over-la-area-crypto-kidnapping",
+   "ts": 1796289635.0
+  },
+  {
+   "src": "The Block",
+   "title": "Upbit co-founder to resign over ‘excessive’ regulations blocking innovation in South Korea: report",
+   "link": "https://www.theblock.co/news/regulation/2026-12-03-upbit-co-founder-to-resign-449619",
+   "ts": 1796295810.0
+  },
+  {
+   "src": "The Block",
+   "title": "Elon Musk says Bitcoin is safe ‘for now’ as cryptography concerns spread",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-03-elon-musk-says-bitcoin-is-safe-for-now-as-cryptography-concerns-spread-449614",
+   "ts": 1796294713.0
+  },
+  {
+   "src": "The Block",
+   "title": "Bitcoin OG miner addresses wake up from 17-year dormancy as analysts link activity to AI-quantum concerns",
+   "link": "https://www.theblock.co/news/defi/2026-12-03-bitcoin-og-miners-wake-up-from-17-year-dormancy-ai-quantum-449608",
+   "ts": 1796291728.0
   }
  ],
  "last_sent": "2026-12-02"
