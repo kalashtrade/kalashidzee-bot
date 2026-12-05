@@ -744,6 +744,73 @@
   "https://www.theblock.co/news/ecosystems/2026-12-04-ripple-ceo-says-firm-moving-faster-to-make-xrp-quantum-safe-as-crypto-scrambles-to-upgrade-security-450165"
  ],
  "x_last": {},
- "pool": [],
+ "pool": [
+  {
+   "src": "CoinDesk",
+   "title": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
+   "link": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed",
+   "ts": 1796436669.0
+  },
+  {
+   "src": "CoinDesk",
+   "title": "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says",
+   "link": "https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says",
+   "ts": 1796434383.0
+  },
+  {
+   "src": "CoinDesk",
+   "title": "Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings",
+   "link": "https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings",
+   "ts": 1796428774.0
+  },
+  {
+   "src": "CoinDesk",
+   "title": "Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan",
+   "link": "https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan",
+   "ts": 1796428300.0
+  },
+  {
+   "src": "CoinDesk",
+   "title": "Kraken parent Payward clears key hurdle to become U.S. crypto trust bank",
+   "link": "https://www.coindesk.com/policy/2026/12/04/kraken-parent-payward-clears-key-hurdle-to-become-u-s-crypto-trust-bank",
+   "ts": 1796425702.0
+  },
+  {
+   "src": "Cointelegraph",
+   "title": "Why Metaplanet might sell Bitcoin to buy back its stock",
+   "link": "https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": 1796424366.0
+  },
+  {
+   "src": "Cointelegraph",
+   "title": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
+   "link": "https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": 1796420913.0
+  },
+  {
+   "src": "Decrypt",
+   "title": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
+   "link": "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation",
+   "ts": 1796421962.0
+  },
+  {
+   "src": "The Block",
+   "title": "Bitcoin’s drop forces Trump Media to send $25M to cover Blockchain.com margin call: Reuters",
+   "link": "https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761",
+   "ts": 1796435310.0
+  },
+  {
+   "src": "The Block",
+   "title": "Twenty One Capital leapfrogs Metaplanet as second-largest bitcoin treasury as BTC sinks to $48,000",
+   "link": "https://www.theblock.co/news/business/2026-12-04-twenty-one-capital-leapfrogs-metaplanet-second-largest-bitcoin-treasury-btc-sinks-48000-450750",
+   "ts": 1796424641.0
+  },
+  {
+   "src": "The Block",
+   "title": "Strategy’s MSTR stock continues fall as unrealized bitcoin losses near $23 billion",
+   "link": "https://www.theblock.co/news/markets/2026-12-04-strategy-mstr-stock-lowest-since-2024-bitcoin-unrealized-losses-450739",
+   "ts": 1796422411.0
+  }
+ ],
  "last_sent": "2026-12-04"
 }
