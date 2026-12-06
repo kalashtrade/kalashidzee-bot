@@ -775,6 +775,24 @@
    "title": "OpenAI, Anthropic say their AI models found weaknesses in internet cryptography as Binance, River move coins",
    "link": "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786",
    "ts": 1796506288.0
+  },
+  {
+   "src": "Cointelegraph",
+   "title": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters",
+   "link": "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": 1796553600.0
+  },
+  {
+   "src": "Cointelegraph",
+   "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
+   "link": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": 1796542800.0
+  },
+  {
+   "src": "Decrypt",
+   "title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
+   "link": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
+   "ts": 1796557078.0
   }
  ],
  "last_sent": "2026-12-05"
