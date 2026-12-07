@@ -782,6 +782,37 @@
   "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811"
  ],
  "x_last": {},
- "pool": [],
+ "pool": [
+  {
+   "src": "Cointelegraph",
+   "title": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
+   "link": "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": 1796605020.0
+  },
+  {
+   "src": "Cointelegraph",
+   "title": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says",
+   "link": "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": 1796600971.0
+  },
+  {
+   "src": "Cointelegraph",
+   "title": "Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest",
+   "link": "https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": 1796599098.0
+  },
+  {
+   "src": "The Block",
+   "title": "Saylor says Bitcoin remains secure against quantum threats, hints at Strategy BTC purchase",
+   "link": "https://www.theblock.co/news/business/2026-12-06-michael-saylor-strategy-bitcoin-purchase-quantum-transition-450824",
+   "ts": 1796596741.0
+  },
+  {
+   "src": "The Block",
+   "title": "NSA weighs restrictions on AI-powered cryptography research as Google, OpenAI and Anthropic pause work: Reuters",
+   "link": "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823",
+   "ts": 1796594001.0
+  }
+ ],
  "last_sent": "2026-12-06"
 }
