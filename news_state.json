@@ -802,6 +802,175 @@
   "https://www.theblock.co/news/ecosystems/2026-12-08-bitcoin-developers-post-quantum-upgrade-proposal-451186"
  ],
  "x_last": {},
- "pool": [],
+ "pool": [
+  {
+   "src": "Cointelegraph",
+   "title": "Anthropic restricts frontier AI models from code-breaking research",
+   "link": "https://cointelegraph.com/news/claudes-frontier-ai-models-now-restricted-from-code-breaking-research?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": 1796779651.0
+  },
+  {
+   "src": "Cointelegraph",
+   "title": "GameStop empties Bitcoin holdings less than 18 months after first buy",
+   "link": "https://cointelegraph.com/news/gamestop-empties-bitcoin-holdings-less-than-18-months-after-first-buy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": 1796772903.0
+  },
+  {
+   "src": "Cointelegraph",
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": 1796769291.0
+  },
+  {
+   "src": "Cointelegraph",
+   "title": "Nexo eyes two crypto exchange deals before year-end as funding tightens",
+   "link": "https://cointelegraph.com/news/nexo-two-crypto-exchange-deals-year-end-2026-funding-tightens?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": 1796764753.0
+  },
+  {
+   "src": "Cointelegraph",
+   "title": "Tether plans stake in Ethena Labs to widen its DeFi reach",
+   "link": "https://cointelegraph.com/news/tether-invest-ethena-labs-widen-defi-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": 1796758584.0
+  },
+  {
+   "src": "Cointelegraph",
+   "title": "Crypto in 401(k)s gets new ground rules from US Labor Department",
+   "link": "https://cointelegraph.com/news/us-labor-department-finalizes-rule-crypto-401ks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": 1796753665.0
+  },
+  {
+   "src": "Cointelegraph",
+   "title": "Bitcoin consolidates near $47K as traders await Fed’s tone on rates",
+   "link": "https://cointelegraph.com/markets/bitcoin-consolidates-47k-traders-feds-tone-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": 1796749319.0
+  },
+  {
+   "src": "Cointelegraph",
+   "title": "SEC proposes broker-dealer overhaul to bring crypto, securities under one roof",
+   "link": "https://cointelegraph.com/news/sec-proposes-new-rules-broker-dealers-crypto-tokenized-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": 1796746739.0
+  },
+  {
+   "src": "Decrypt",
+   "title": "'Can You Shut Up Already?': Crypto World Turns on Cloudflare's 'Serial Vagueposter' Over Another Bitcoin Warning",
+   "link": "https://decrypt.co/384853/cloudflare-ceo-bitcoin-quantum-warning-backlash",
+   "ts": 1796766363.0
+  },
+  {
+   "src": "Decrypt",
+   "title": "Bitcoin Developers Have a Plan B if AI or Quantum Computers Break Its Future Security",
+   "link": "https://decrypt.co/384846/bitcoin-developers-plan-b-quantum-computers-break-future-security",
+   "ts": 1796762162.0
+  },
+  {
+   "src": "Decrypt",
+   "title": "Google Launches Nano Banana 3, Taking on OpenAI and Photoshop With More Precise Image Editing",
+   "link": "https://decrypt.co/384843/google-launches-nano-banana-3-openai-photoshop",
+   "ts": 1796759163.0
+  },
+  {
+   "src": "Decrypt",
+   "title": "The Fed Will Decide on Interest Rates Tomorrow: Here’s What to Expect",
+   "link": "https://decrypt.co/384837/fed-decide-interest-rates-heres-what-expect",
+   "ts": 1796757363.0
+  },
+  {
+   "src": "Decrypt",
+   "title": "Microsoft Wants Governments to Put Legal Limits on AI Development",
+   "link": "https://decrypt.co/384839/microsoft-wants-governments-legal-limits-ai-development",
+   "ts": 1796754963.0
+  },
+  {
+   "src": "Decrypt",
+   "title": "ETH, HYPE, BTC, SILVER, NVDA: Most Traded Perps On Decrypt",
+   "link": "https://decrypt.co/384815/eth-hype-btc-silver-nvda-most-traded-perps-on-decrypt",
+   "ts": 1796752483.0
+  },
+  {
+   "src": "Decrypt",
+   "title": "Bitcoin Holders Are $177 Billion Underwater, the Largest Paper Loss in History",
+   "link": "https://decrypt.co/384824/bitcoin-holders-underwater-btc-below-long-term-price-trend",
+   "ts": 1796746639.0
+  },
+  {
+   "src": "Decrypt",
+   "title": "MetaMask Wants to Be Where Your Paycheck Lands—Starting in Brazil and the US",
+   "link": "https://decrypt.co/384792/metamask-paycheck-stablecoins-brazil-us",
+   "ts": 1796738462.0
+  },
+  {
+   "src": "Decrypt",
+   "title": "Morning Minute: The Institutions Back Bitcoin’s Quantum Defense Plan",
+   "link": "https://decrypt.co/384812/morning-minute-the-institutions-back-bitcoins-quantum-defense-plan",
+   "ts": 1796735880.0
+  },
+  {
+   "src": "Decrypt",
+   "title": "EU Proposes Ban on KuCoin in New Russia Sanctions Package: Report",
+   "link": "https://decrypt.co/384809/eu-proposes-ban-on-kucoin-in-new-russia-sanctions-package-report",
+   "ts": 1796731169.0
+  },
+  {
+   "src": "Decrypt",
+   "title": "Jack Dorsey-Backed Bitcoin Wallet Bitkey Hit by Shipping Partner Data Breach",
+   "link": "https://decrypt.co/384801/jack-dorsey-backed-bitcoin-wallet-bitkey-hit-by-shipping-partner-data-breach",
+   "ts": 1796727136.0
+  },
+  {
+   "src": "Decrypt",
+   "title": "Anthropic, OpenAI Found Flaw in Weaker Version of Elliptic Curve Cryptography: Report",
+   "link": "https://decrypt.co/384794/anthropic-openai-found-flaw-in-weaker-version-of-elliptic-curve-cryptography-report",
+   "ts": 1796724777.0
+  },
+  {
+   "src": "The Block",
+   "title": "Strategy says Bitcoin quantum upgrade could take until mid-2027 as dormant coins pose challenge: Mizuho",
+   "link": "https://www.theblock.co/news/markets/2026-12-08-strategy-bitcoin-quantum-upgrade-migration-2027-mizuho-451618",
+   "ts": 1796768213.0
+  },
+  {
+   "src": "The Block",
+   "title": "Circle defeats medtech company’s bid to recover $1 million in USDC lost to a typo",
+   "link": "https://www.theblock.co/news/business/2026-12-08-circle-defeats-medtech-companys-bid-recover-1-million-usdc-lost-to-typo-451619",
+   "ts": 1796767455.0
+  },
+  {
+   "src": "The Block",
+   "title": "Department of Labor clears regulatory path for crypto in 401(k)s despite volatility concerns",
+   "link": "https://www.theblock.co/news/regulation/2026-12-08-department-of-labor-clears-regulatory-path-for-crypto-in-401ks-despite-volatility-concerns-451607",
+   "ts": 1796758692.0
+  },
+  {
+   "src": "The Block",
+   "title": "Anthropic bans use of Claude to develop new ways to break cryptography",
+   "link": "https://www.theblock.co/news/markets/2026-12-08-anthropic-bans-claude-use-cryptography-451592",
+   "ts": 1796757241.0
+  },
+  {
+   "src": "The Block",
+   "title": "Solana on track to ‘smash’ its post-quantum security deadlines, Anza CEO says",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-08-solana-track-smash-post-quantum-security-deadlines-anza-ceo-says-451564",
+   "ts": 1796756181.0
+  },
+  {
+   "src": "The Block",
+   "title": "Solana-based prediction markets platform Proto raises $5 million to offer up to 10x leverage",
+   "link": "https://www.theblock.co/news/deals/2026-12-08-solana-prediction-markets-platform-proto-10x-leverage-funding-451576",
+   "ts": 1796753358.0
+  },
+  {
+   "src": "The Block",
+   "title": "SEC closed an inquiry into Trump-backed World Liberty Financial weeks after inauguration, report finds",
+   "link": "https://www.theblock.co/news/regulation/2026-12-08-sec-closed-inquiry-into-trump-world-liberty-financial-weeks-after-inauguration-report-451566",
+   "ts": 1796750469.0
+  },
+  {
+   "src": "The Block",
+   "title": "Zcash holders back post-quantum upgrades and shielded pool safeguards in near-unanimous vote",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-08-zcash-holders-back-post-quantum-upgrades-shielded-pool-safeguards-near-unanimous-vote-451502",
+   "ts": 1796747739.0
+  }
+ ],
  "last_sent": "2026-12-08"
 }
