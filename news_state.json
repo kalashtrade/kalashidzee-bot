@@ -802,6 +802,151 @@
   "https://www.theblock.co/news/regulation/2026-12-08-cftc-selig-signals-more-crypto-regulation-452540"
  ],
  "x_last": {},
- "pool": [],
+ "pool": [
+  {
+   "src": "Cointelegraph",
+   "title": "Hong Kong passes crypto tax break, courting funds and family offices",
+   "link": "https://cointelegraph.com/news/hong-kong-passes-crypto-tax-break-courting-funds-and-family-offices?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": 1796871826.0
+  },
+  {
+   "src": "Cointelegraph",
+   "title": "Anthropic’s elliptic curve attack could cost ‘hundreds of millions to billions’",
+   "link": "https://cointelegraph.com/news/anthropics-elliptic-curve-attack-could-cost-hundreds-of-millions-to-billions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": 1796864604.0
+  },
+  {
+   "src": "Cointelegraph",
+   "title": "Broadridge pilots stock tokenization for employee shareholders",
+   "link": "https://cointelegraph.com/news/broadridge-pilots-stock-tokenization-employee-shareholders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": 1796857825.0
+  },
+  {
+   "src": "Cointelegraph",
+   "title": "Fed’s Warsh holds hawkish line as inflation outlook shows signs of relief",
+   "link": "https://cointelegraph.com/news/feds-warsh-signals-changes-to-interest-rate-forecasts-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": 1796855017.0
+  },
+  {
+   "src": "Cointelegraph",
+   "title": "Cypherpunk moves to shore up share price with reverse stock split",
+   "link": "https://cointelegraph.com/news/cypherpunk-shore-up-share-price-reverse-stock-split-nasdaq?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": 1796851174.0
+  },
+  {
+   "src": "Cointelegraph",
+   "title": "Lummis says US regulators could use stalled CLARITY Act as regulatory blueprint",
+   "link": "https://cointelegraph.com/news/lummis-us-sec-cftc-stalled-clarity-act-regulatory-blueprint?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": 1796849693.0
+  },
+  {
+   "src": "Cointelegraph",
+   "title": "Fed raises rates by 25 basis points, projects further hikes in 2027",
+   "link": "https://cointelegraph.com/news/fed-raises-interest-rates-25-basis-points-crypto-investors-eye-2027-outlook?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": 1796843145.0
+  },
+  {
+   "src": "Cointelegraph",
+   "title": "Lagarde calls digital euro ‘much better’ than stablecoins as EU talks advance",
+   "link": "https://cointelegraph.com/news/lagarde-digital-euro-much-better-stablecoins-eu-cbdc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": 1796842241.0
+  },
+  {
+   "src": "Cointelegraph",
+   "title": "Prediction markets, digital dollar face new curbs in Senate defense bill",
+   "link": "https://cointelegraph.com/news/prediction-markets-digital-dollar-cbdc-curbs-senate-defense-bill?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": 1796840490.0
+  },
+  {
+   "src": "Cointelegraph",
+   "title": "Wall Street already has the customers crypto wants",
+   "link": "https://cointelegraph.com/news/wall-street-already-has-the-customers-crypto-wants?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": 1796836863.0
+  },
+  {
+   "src": "Cointelegraph",
+   "title": "Bitcoin reclaims $50K as markets await Fed rate decision",
+   "link": "https://cointelegraph.com/markets/bitcoin-passes-50k-btc-price-gains-near-8-fed-rates-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": 1796833670.0
+  },
+  {
+   "src": "The Block",
+   "title": "CryptoQuant says Bitcoin’s quantum upgrade could take all of 2027 or longer, 83 crypto firms join forces on post-quantum security, and more",
+   "link": "https://www.theblock.co/newsletters/the-daily/2026-12-10-cryptoquant-bitcoin-quantum-upgrade-2027-or-longer-83-crypto-firms-post-quantum-security-more-news-453114",
+   "ts": 1796880000.0
+  },
+  {
+   "src": "The Block",
+   "title": "SEC’s Trading and Markets Division to prioritize framework for self-custodial wallets",
+   "link": "https://www.theblock.co/news/regulation/2026-12-09-sec-framework-for-self-custodial-wallets-453156",
+   "ts": 1796872640.0
+  },
+  {
+   "src": "The Block",
+   "title": "Sen. Lummis pushes crypto ETF protections amid warnings over future quantum threats",
+   "link": "https://www.theblock.co/news/regulation/2026-12-09-se-lummis-pushes-crypto-etf-protections-warnings-future-quantum-threats-453120",
+   "ts": 1796854842.0
+  },
+  {
+   "src": "The Block",
+   "title": "Bitcoin, ether walk back gains as Fed raises rates despite Trump demands for cuts",
+   "link": "https://www.theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-cuts-452807",
+   "ts": 1796847819.0
+  },
+  {
+   "src": "The Block",
+   "title": "CryptoQuant says bitcoin’s price outlook depends on progress toward quantum resistance",
+   "link": "https://www.theblock.co/news/markets/2026-12-09-cryptoquant-bitcoin-price-outlook-depends-progress-toward-quantum-resistance-452685",
+   "ts": 1796845269.0
+  },
+  {
+   "src": "The Block",
+   "title": "Coinbase, Ripple and 81 other crypto firms commit to post-quantum security in joint letter",
+   "link": "https://www.theblock.co/news/regulation/2026-12-09-coinbase-ripple-81-crypto-firms-commit-post-quantum-security-joint-letter-452800",
+   "ts": 1796844430.0
+  },
+  {
+   "src": "The Block",
+   "title": "SEC staff gives Fiat Chain Foundation no-action relief for ‘use it or lose it’ token",
+   "link": "https://www.theblock.co/news/regulation/2026-12-09-sec-staff-gives-fiat-chain-foundation-no-action-relief-for-use-it-or-lose-it-token-452681",
+   "ts": 1796841829.0
+  },
+  {
+   "src": "The Block",
+   "title": "Binance patches security flaw that let outsiders see users’ trades and positions in real time",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-09-binance-patches-security-flaw-let-outsiders-see-users-trades-positions-real-time-452665",
+   "ts": 1796838781.0
+  },
+  {
+   "src": "The Block",
+   "title": "OCC’s Gould says agency is ‘restoring’ credibility as Democratic oversight looms",
+   "link": "https://www.theblock.co/news/regulation/2026-12-09-occs-gould-says-agency-is-restoring-credibility-as-democratic-oversight-looms-452669",
+   "ts": 1796838415.0
+  },
+  {
+   "src": "The Block",
+   "title": "Crypto’s Quantum Selloff",
+   "link": "https://www.theblock.co/newsletters/data-and-insights/2026-12-09-cryptos-quantum-selloff-452615",
+   "ts": 1796835718.0
+  },
+  {
+   "src": "The Block",
+   "title": "Coinbase now offers stock rewards on credit card purchases, expanding beyond bitcoin",
+   "link": "https://www.theblock.co/news/business/2026-12-09-coinbase-stock-rewards-one-credit-card-bitcoin-452656",
+   "ts": 1796835600.0
+  },
+  {
+   "src": "The Block",
+   "title": "Starknet open-sources post-quantum Layer 1 code with plans for early 2027 launch",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-09-starknet-open-sources-post-quantum-layer-1-code-plans-early-2027-launch-452637",
+   "ts": 1796834544.0
+  },
+  {
+   "src": "The Block",
+   "title": "Cboe and Ondo Finance sign MOU to explore tokenized equities and ETFs",
+   "link": "https://www.theblock.co/news/business/2026-12-09-cboe-ondo-finance-tokenized-equities-etfs-mou-452638",
+   "ts": 1796834060.0
+  }
+ ],
  "last_sent": "2026-12-09"
 }
