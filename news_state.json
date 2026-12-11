@@ -802,6 +802,145 @@
   "https://www.theblock.co/news/regulation/2026-12-10-hong-kong-crypto-tax-break-bill-453183"
  ],
  "x_last": {},
- "pool": [],
+ "pool": [
+  {
+   "src": "Cointelegraph",
+   "title": "Robinhood event contracts increase 117% as crypto trading volume nearly halves",
+   "link": "https://cointelegraph.com/news/robinhood-event-contracts-rise-117-crypto-trading-halves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": 1796994900.0
+  },
+  {
+   "src": "Cointelegraph",
+   "title": "Zcash testnet adds post-quantum addresses, freezes Sapling deposits",
+   "link": "https://cointelegraph.com/news/zcash-post-quantum-addresses-testnet-freezes-sapling-deposits?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": 1796992891.0
+  },
+  {
+   "src": "Cointelegraph",
+   "title": "Ledger says Bitcoin Taproot flaw was patched in November",
+   "link": "https://cointelegraph.com/news/ledger-bitcoin-taproot-flaw-patched-november?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": 1796989928.0
+  },
+  {
+   "src": "Cointelegraph",
+   "title": "THORChain proposal offers nodes a way to turn away illicit funds",
+   "link": "https://cointelegraph.com/news/thorchain-proposal-nodes-turn-away-illicit-funds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": 1796987280.0
+  },
+  {
+   "src": "Cointelegraph",
+   "title": "Blockchain.com among first crypto exchanges registered by Nigerian SEC",
+   "link": "https://cointelegraph.com/news/blockchaincom-secures-nigerian-sec-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": 1796983355.0
+  },
+  {
+   "src": "Cointelegraph",
+   "title": "Washington state judge rules Coinbase staking is not a security",
+   "link": "https://cointelegraph.com/news/washington-judge-rules-coinbase-staking-service-not-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": 1796980493.0
+  },
+  {
+   "src": "Cointelegraph",
+   "title": "Bitcoin extends losses as AI financing fears hit Asian stocks",
+   "link": "https://cointelegraph.com/markets/bitcoin-losses-ai-financing-fears-asian-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": 1796975916.0
+  },
+  {
+   "src": "Cointelegraph",
+   "title": "Anthropic warns it may be unable to stop AI from deploying itself",
+   "link": "https://cointelegraph.com/news/anthropic-warns-it-may-be-unable-to-stop-ai-from-deploying-itself?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": 1796961083.0
+  },
+  {
+   "src": "Cointelegraph",
+   "title": "Tezos co-founder pitches emergency ‘rescue keys’ in post-quantum upgrade",
+   "link": "https://cointelegraph.com/news/tezos-co-founder-pitches-emergency-rescue-keys-in-post-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": 1796957007.0
+  },
+  {
+   "src": "Cointelegraph",
+   "title": "Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading",
+   "link": "https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": 1796950547.0
+  },
+  {
+   "src": "Cointelegraph",
+   "title": "Ledger users urged to update devices over Bitcoin Taproot flaw",
+   "link": "https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": 1796947907.0
+  },
+  {
+   "src": "Decrypt",
+   "title": "Morning Minute: Crypto’s Race to Post-Quantum Accelerates",
+   "link": "https://decrypt.co/385003/morning-minute-cryptos-race-to-post-quantum-accelerates",
+   "ts": 1796996024.0
+  },
+  {
+   "src": "Decrypt",
+   "title": "Zcash Activates Quantum-Resistant Signatures on Testnet as Mainnet Upgrade Nears",
+   "link": "https://decrypt.co/385001/zcash-activates-quantum-resistant-signatures-on-testnet-as-mainnet-upgrade-nears",
+   "ts": 1796992669.0
+  },
+  {
+   "src": "Decrypt",
+   "title": "Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
+   "link": "https://decrypt.co/384997/baltimore-sues-two-bitcoin-atm-firms-as-crypto-kiosk-crackdown-spreads",
+   "ts": 1796988915.0
+  },
+  {
+   "src": "Decrypt",
+   "title": "Ledger Confirms Taproot Flaw in Older Bitcoin App, Urges Users to Move Funds Today",
+   "link": "https://decrypt.co/384994/ledger-users-urged-to-move-taproot-bitcoin-after-researcher-flags-key-exposure-flaw",
+   "ts": 1796983316.0
+  },
+  {
+   "src": "The Block",
+   "title": "Ledger confirms flaw in older Bitcoin app versions, urges affected Taproot users to move funds today",
+   "link": "https://www.theblock.co/news/business/2026-12-11-ledger-confirms-flaw-in-older-bitcoin-app-versions-urges-affected-taproot-users-to-move-funds-today-454711",
+   "ts": 1796994897.0
+  },
+  {
+   "src": "The Block",
+   "title": "Three dormant Ethereum addresses wake up to move $133 million in ETH after more than 10 years",
+   "link": "https://www.theblock.co/news/markets/2026-12-11-three-dormant-ethereum-addresses-wake-up-to-move-133-million-in-eth-after-more-than-10-years-454704",
+   "ts": 1796989559.0
+  },
+  {
+   "src": "The Block",
+   "title": "FDIC board approves final rule implementing GENIUS Act for payment stablecoins",
+   "link": "https://www.theblock.co/news/regulation/2026-12-11-fdic-board-approves-final-rule-genius-act-454693",
+   "ts": 1796980243.0
+  },
+  {
+   "src": "The Block",
+   "title": "Japanese conglomerate SBI’s stake in XRP treasury firm Evernorth plunges 57% in value",
+   "link": "https://www.theblock.co/news/business/2026-12-11-japans-sbi-paper-loss-evernorth-454689",
+   "ts": 1796979673.0
+  },
+  {
+   "src": "The Block",
+   "title": "Washington judge rules Coinbase staking is not a security, ends 3.5-year legal battle",
+   "link": "https://www.theblock.co/news/business/2026-12-11-washington-coinbase-staking-case-454684",
+   "ts": 1796968820.0
+  },
+  {
+   "src": "The Block",
+   "title": "Bitcoin long liquidations near $10 billion in Q4, dormant BTC whale moves $28 million after 15 years, and more",
+   "link": "https://www.theblock.co/newsletters/the-daily/2026-12-11-bitcoin-long-liquidations-near-10-billion-in-q4-dormant-btc-whale-moves-28-million-after-15-years-and-more-454665",
+   "ts": 1796967300.0
+  },
+  {
+   "src": "The Block",
+   "title": "Bitcoin developer issues ‘urgent security warning’ on older Ledger devices involving Taproot keys",
+   "link": "https://www.theblock.co/news/web3/2026-12-10-bitcoin-developer-security-warning-ledger-devices-454668",
+   "ts": 1796958402.0
+  },
+  {
+   "src": "The Block",
+   "title": "Nestlé confirms data breach as hackers demand $80 million in bitcoin, monero",
+   "link": "https://www.theblock.co/news/business/2026-12-10-nestle-confirms-data-breach-hackers-demand-80-million-bitcoin-monero-454288",
+   "ts": 1796935256.0
+  }
+ ],
  "last_sent": "2026-12-10"
 }
