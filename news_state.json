@@ -802,6 +802,19 @@
   "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033"
  ],
  "x_last": {},
- "pool": [],
+ "pool": [
+  {
+   "src": "Cointelegraph",
+   "title": "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
+   "link": "https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": 1797156660.0
+  },
+  {
+   "src": "Cointelegraph",
+   "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
+   "link": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": 1797145620.0
+  }
+ ],
  "last_sent": "2026-12-12"
 }
