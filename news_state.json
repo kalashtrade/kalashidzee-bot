@@ -802,6 +802,67 @@
   "https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159"
  ],
  "x_last": {},
- "pool": [],
+ "pool": [
+  {
+   "src": "Cointelegraph",
+   "title": "Binance restricts KuCoin transactions following EU sanctions",
+   "link": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": 1797631548.0
+  },
+  {
+   "src": "Cointelegraph",
+   "title": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
+   "link": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": 1797629481.0
+  },
+  {
+   "src": "Cointelegraph",
+   "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
+   "link": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": 1797628162.0
+  },
+  {
+   "src": "Cointelegraph",
+   "title": "French Parliament passes 2027 budget without stablecoin swap tax",
+   "link": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": 1797626941.0
+  },
+  {
+   "src": "Cointelegraph",
+   "title": "SEC staff grants relief for Bullish, Equiniti stock tokenization",
+   "link": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": 1797626523.0
+  },
+  {
+   "src": "Decrypt",
+   "title": "Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
+   "link": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
+   "ts": 1797629762.0
+  },
+  {
+   "src": "Decrypt",
+   "title": "13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
+   "link": "https://decrypt.co/385392/13-years-ago-bitcoin-meme-born-who-still-hodling",
+   "ts": 1797622562.0
+  },
+  {
+   "src": "The Block",
+   "title": "SEC staff issues no-action letter letting Equiniti, Bullish convert shares to tokens",
+   "link": "https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203",
+   "ts": 1797631749.0
+  },
+  {
+   "src": "The Block",
+   "title": "Binance adds USDC-settled perpetuals for chip stocks, gold and silver",
+   "link": "https://www.theblock.co/news/markets/2026-12-18-binance-adding-usdc-settled-perpetuals-chip-stocks-precious-metals-456186",
+   "ts": 1797628589.0
+  },
+  {
+   "src": "The Block",
+   "title": "Kalshi and five Native American tribes launch prediction-markets consortium",
+   "link": "https://www.theblock.co/news/regulation/2026-12-18-kalshi-and-five-native-american-tribes-launch-prediction-markets-consortium-456187",
+   "ts": 1797626889.0
+  }
+ ],
  "last_sent": "2026-12-18"
 }
