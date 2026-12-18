@@ -13,10 +13,10 @@
    "stop_pct": 4.0,
    "level": 7.756,
    "symbol": "LINK",
-   "cur_stop": 7.44948288,
-   "hit": 0,
-   "remaining": 1.0,
-   "r": 0.0,
+   "cur_stop": 7.759878,
+   "hit": 1,
+   "remaining": 0.5,
+   "r": 0.15839074495022126,
    "closed": false,
    "tp_r": [
     2.0,
@@ -28,7 +28,7 @@
     0.25,
     0.25
    ],
-   "last_ts": 1797614074469,
+   "last_ts": 1797632123304,
    "status": "open"
   }
  ],
