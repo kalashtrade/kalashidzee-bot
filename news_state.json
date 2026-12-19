@@ -802,6 +802,19 @@
   "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197"
  ],
  "x_last": {},
- "pool": [],
+ "pool": [
+  {
+   "src": "Decrypt",
+   "title": "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
+   "link": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027",
+   "ts": 1797692463.0
+  },
+  {
+   "src": "The Block",
+   "title": "Gala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist attack",
+   "link": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215",
+   "ts": 1797705141.0
+  }
+ ],
  "last_sent": "2026-12-19"
 }
