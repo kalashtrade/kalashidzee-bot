@@ -802,6 +802,55 @@
   "https://www.theblock.co/news/business/2026-12-22-circle-backs-variational-with-300-million-as-omni-moves-to-arc-456579"
  ],
  "x_last": {},
- "pool": [],
+ "pool": [
+  {
+   "src": "Cointelegraph",
+   "title": "Crypto exchange Paribu halts withdrawals after hot wallet incident",
+   "link": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": 1797980548.0
+  },
+  {
+   "src": "Cointelegraph",
+   "title": "Gemini expands prediction market business as crypto trading slows",
+   "link": "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": 1797971360.0
+  },
+  {
+   "src": "Cointelegraph",
+   "title": "Nomura’s crypto trading freeze sends staff to padel courts: Report",
+   "link": "https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": 1797968713.0
+  },
+  {
+   "src": "Cointelegraph",
+   "title": "CoinDesk sale talk surfaces 3 years after Bullish takeover",
+   "link": "https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": 1797967344.0
+  },
+  {
+   "src": "Cointelegraph",
+   "title": "VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout",
+   "link": "https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": 1797966584.0
+  },
+  {
+   "src": "Cointelegraph",
+   "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
+   "link": "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": 1797959735.0
+  },
+  {
+   "src": "Decrypt",
+   "title": "Five of the Best-Performing Crypto Stocks of 2026",
+   "link": "https://decrypt.co/385506/five-best-performing-crypto-stocks-2026",
+   "ts": 1797966062.0
+  },
+  {
+   "src": "The Block",
+   "title": "Zcash surges 25%, bitcoin edges higher after Anthropic publishes post-quantum research notes",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611",
+   "ts": 1797974707.0
+  }
+ ],
  "last_sent": "2026-12-22"
 }
