@@ -802,6 +802,43 @@
   "https://www.theblock.co/news/ecosystems/2026-12-21-michael-saylor-cracking-bitcoin-keys-takes-4-quadrillion-years-opposes-mandatory-post-quantum-upgrades-456273"
  ],
  "x_last": {},
- "pool": [],
+ "pool": [
+  {
+   "src": "Cointelegraph",
+   "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
+   "link": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": 1797899154.0
+  },
+  {
+   "src": "Cointelegraph",
+   "title": "Bangladesh banks begin restoring online services after cyberattack fears",
+   "link": "https://cointelegraph.com/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": 1797897396.0
+  },
+  {
+   "src": "Cointelegraph",
+   "title": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
+   "link": "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": 1797894495.0
+  },
+  {
+   "src": "Cointelegraph",
+   "title": "US Congress passes bill to ban prediction market bets on war, death",
+   "link": "https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": 1797889233.0
+  },
+  {
+   "src": "Cointelegraph",
+   "title": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
+   "link": "https://cointelegraph.com/markets/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": 1797874976.0
+  },
+  {
+   "src": "The Block",
+   "title": "DOJ shuts down 48 websites allegedly tied to crypto Ponzi-style scheme",
+   "link": "https://www.theblock.co/news/regulation/2026-12-21-doj-shuts-down-48-websites-allegedly-tied-to-crypto-ponzi-style-scheme-456459",
+   "ts": 1797889599.0
+  }
+ ],
  "last_sent": "2026-12-21"
 }
