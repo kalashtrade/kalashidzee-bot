@@ -802,6 +802,31 @@
   "https://www.theblock.co/news/ecosystems/2026-12-23-ethereum-foundation-tests-whether-ai-can-handle-networks-future-upgrades-456647"
  ],
  "x_last": {},
- "pool": [],
+ "pool": [
+  {
+   "src": "Decrypt",
+   "title": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
+   "link": "https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats",
+   "ts": 1798059663.0
+  },
+  {
+   "src": "Decrypt",
+   "title": "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
+   "link": "https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors",
+   "ts": 1798056062.0
+  },
+  {
+   "src": "The Block",
+   "title": "From CZ to Crypto Mom: 10 standout interviews from The Block in 2026",
+   "link": "https://www.theblock.co/news/business/2026-12-23-cz-to-crypto-mom-10-standout-interviews-from-the-block-2026-456017",
+   "ts": 1798068662.0
+  },
+  {
+   "src": "The Block",
+   "title": "Crypto inflows to sanctioned entities fell 32% to nearly $60 billion in 2026: TRM Labs",
+   "link": "https://www.theblock.co/news/regulation/2026-12-23-crypto-inflows-to-sanctioned-entities-fell-32-to-nearly-60-billion-in-2026-trm-labs-456655",
+   "ts": 1798060367.0
+  }
+ ],
  "last_sent": "2026-12-23"
 }
