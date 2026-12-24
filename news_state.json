@@ -802,6 +802,13 @@
   "https://www.theblock.co/news/regulation/2026-12-24-asias-crypto-regulation-enters-new-phase-of-maturity-in-2026-as-stablecoins-take-center-stage-455121"
  ],
  "x_last": {},
- "pool": [],
+ "pool": [
+  {
+   "src": "The Block",
+   "title": "The year in data: 5 charts that show how crypto changed in 2026",
+   "link": "https://www.theblock.co/news/markets/2026-12-24-the-year-in-data-5-charts-that-show-how-crypto-changed-in-2026-447672",
+   "ts": 1798142462.0
+  }
+ ],
  "last_sent": "2026-12-24"
 }
