@@ -802,6 +802,25 @@
   "https://decrypt.co/385030/the-year-in-prediction-markets-2026-insider-trading-rumbles-regulators-and-lawmakers"
  ],
  "x_last": {},
- "pool": [],
+ "pool": [
+  {
+   "src": "Cointelegraph",
+   "title": "The $10B question: Where is crypto safe after 2026?",
+   "link": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": 1798394400.0
+  },
+  {
+   "src": "Decrypt",
+   "title": "The Year in Gaming 2026: AI Changes the Game",
+   "link": "https://decrypt.co/385032/the-year-in-gaming-2026-ai-changes-the-game",
+   "ts": 1798394463.0
+  },
+  {
+   "src": "The Block",
+   "title": "Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash’s fund takes the crown",
+   "link": "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874",
+   "ts": 1798397959.0
+  }
+ ],
  "last_sent": "2026-12-27"
 }
