@@ -13,10 +13,10 @@
    "stop_pct": 4.0,
    "level": 0.7925,
    "symbol": "XRP",
-   "cur_stop": 0.8237879,
-   "hit": 0,
-   "remaining": 1.0,
-   "r": 0.0,
+   "cur_stop": 0.79210375,
+   "hit": 1,
+   "remaining": 0.5,
+   "r": 0.13029836234025008,
    "closed": false,
    "tp_r": [
     2.0,
@@ -28,7 +28,7 @@
     0.25,
     0.25
    ],
-   "last_ts": 1798419893261,
+   "last_ts": 1798421723514,
    "status": "open"
   }
  ],
