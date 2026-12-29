@@ -802,6 +802,61 @@
   "https://www.theblock.co/news/business/2026-12-28-nomura-to-sell-crypto-subsidiary-laser-digital-457905"
  ],
  "x_last": {},
- "pool": [],
+ "pool": [
+  {
+   "src": "Cointelegraph",
+   "title": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
+   "link": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": 1798503645.0
+  },
+  {
+   "src": "Cointelegraph",
+   "title": "Bitget Wallet denies breach after discovery of fake AI agent tools",
+   "link": "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": 1798492485.0
+  },
+  {
+   "src": "Cointelegraph",
+   "title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
+   "link": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": 1798491372.0
+  },
+  {
+   "src": "Cointelegraph",
+   "title": "Ethereum L2 HPP to shut down mainnet, migrate to Base",
+   "link": "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": 1798486806.0
+  },
+  {
+   "src": "Cointelegraph",
+   "title": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
+   "link": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": 1798485430.0
+  },
+  {
+   "src": "Decrypt",
+   "title": "Google Moves to Stop Gemini From Helping Users Break Encryption",
+   "link": "https://decrypt.co/385712/google-stop-gemini-helping-users-break-encryption",
+   "ts": 1798495921.0
+  },
+  {
+   "src": "Decrypt",
+   "title": "China Takes First Step Toward Sweeping AI Law With New Safety and Liability Rules",
+   "link": "https://decrypt.co/385708/china-ai-law-safety-liability-rules",
+   "ts": 1798489792.0
+  },
+  {
+   "src": "Decrypt",
+   "title": "Users Find 'Spyware' in Claude Desktop. Anthropic Calls It a Test",
+   "link": "https://decrypt.co/385700/claude-desktop-spyware-keystrokes-scan-pc-anthropic",
+   "ts": 1798484190.0
+  },
+  {
+   "src": "The Block",
+   "title": "Vietnam grants SCEX its first crypto exchange license as regulated market takes shape",
+   "link": "https://www.theblock.co/news/regulation/2026-12-28-vietnam-grants-scex-first-crypto-exchange-license-regulated-market-takes-shape-457936",
+   "ts": 1798483516.0
+  }
+ ],
  "last_sent": "2026-12-28"
 }
