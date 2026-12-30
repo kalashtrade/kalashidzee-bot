@@ -802,6 +802,79 @@
   "https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994"
  ],
  "x_last": {},
- "pool": [],
+ "pool": [
+  {
+   "src": "Cointelegraph",
+   "title": "21Shares to shutter 9 US crypto ETFs in January",
+   "link": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": 1798585360.0
+  },
+  {
+   "src": "Cointelegraph",
+   "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
+   "link": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": 1798582363.0
+  },
+  {
+   "src": "Cointelegraph",
+   "title": "Polygon’s $1T stablecoin year follows shift toward payments",
+   "link": "https://cointelegraph.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": 1798582194.0
+  },
+  {
+   "src": "Cointelegraph",
+   "title": "Solana lender Save to shut down after exploit, citing AI security risks",
+   "link": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": 1798581585.0
+  },
+  {
+   "src": "Cointelegraph",
+   "title": "BitMart liquidators, founder clash over unauthorized crypto transfers",
+   "link": "https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": 1798579513.0
+  },
+  {
+   "src": "Cointelegraph",
+   "title": "Ethereum to pause attester slashing amid AI security concerns",
+   "link": "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": 1798576554.0
+  },
+  {
+   "src": "Cointelegraph",
+   "title": "Argentina rules out crypto payments for citizenship amid economic recession",
+   "link": "https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": 1798571230.0
+  },
+  {
+   "src": "Decrypt",
+   "title": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
+   "link": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss",
+   "ts": 1798580163.0
+  },
+  {
+   "src": "Decrypt",
+   "title": "FBI Investigates Hack That Stole Code From Google’s Most Powerful AI Model",
+   "link": "https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model",
+   "ts": 1798576497.0
+  },
+  {
+   "src": "Decrypt",
+   "title": "CFTC Overstepped in Approving Stock Perps, Judge Rules, Halting Kalshi and Coinbase Bets",
+   "link": "https://decrypt.co/385762/cftc-overstepped-approving-stock-perps-kalshi-coinbase",
+   "ts": 1798574890.0
+  },
+  {
+   "src": "Decrypt",
+   "title": "One of the World's Top Bitcoin Mining Nations Is Now Mining for the State",
+   "link": "https://decrypt.co/385760/kazakhstan-bitcoin-mining-state-crypto-reserve",
+   "ts": 1798571763.0
+  },
+  {
+   "src": "The Block",
+   "title": "Judge halts CFTC approval of single-stock perpetual futures, says agency ‘acted unlawfully’",
+   "link": "https://www.theblock.co/news/regulation/2026-12-29-judge-halts-cftc-approval-single-stock-perpetual-futures-says-agency-acted-unlawfully-458004",
+   "ts": 1798570466.0
+  }
+ ],
  "last_sent": "2026-12-29"
 }
