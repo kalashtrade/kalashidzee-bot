@@ -802,6 +802,97 @@
   "https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701"
  ],
  "x_last": {},
- "pool": [],
+ "pool": [
+  {
+   "src": "Cointelegraph",
+   "title": "Fed officials float larger rate hikes as inflation progress stalls",
+   "link": "https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": 1798667173.0
+  },
+  {
+   "src": "Cointelegraph",
+   "title": "Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn",
+   "link": "https://cointelegraph.com/news/zcash-nears-1k-back-to-back-annual-gains-despite-crypto-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": 1798661065.0
+  },
+  {
+   "src": "Cointelegraph",
+   "title": "New York overhauls stablecoin rules ahead of GENIUS Act rollout",
+   "link": "https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": 1798659507.0
+  },
+  {
+   "src": "Cointelegraph",
+   "title": "Ethereum researcher claims AI advance that could weaken crypto wallet security",
+   "link": "https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": 1798657785.0
+  },
+  {
+   "src": "Cointelegraph",
+   "title": "Bittensor co-founder pledges to repay users after $39M hack",
+   "link": "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": 1798655150.0
+  },
+  {
+   "src": "Cointelegraph",
+   "title": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
+   "link": "https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": 1798647692.0
+  },
+  {
+   "src": "Cointelegraph",
+   "title": "Bitcoin price tests $49K as markets brace for Fed minutes",
+   "link": "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": 1798646341.0
+  },
+  {
+   "src": "Decrypt",
+   "title": "Meta’s AI Chief Apologizes After Leaked Audio Reveals What He Thinks of Human Workers",
+   "link": "https://decrypt.co/385846/meta-ai-chief-apologizes-leaked-audio-reveals",
+   "ts": 1798664212.0
+  },
+  {
+   "src": "Decrypt",
+   "title": "An Anonymous GitHub User May Have Solved One of Math’s Biggest Problems With Claude",
+   "link": "https://decrypt.co/385827/anonymous-github-user-solved-math-biggest-problems-claude",
+   "ts": 1798656364.0
+  },
+  {
+   "src": "Decrypt",
+   "title": "SpaceX Stock Sinks After Musk’s Engineers Get Caught Secretly Using Claude to Train Grok",
+   "link": "https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok",
+   "ts": 1798652792.0
+  },
+  {
+   "src": "Decrypt",
+   "title": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs",
+   "link": "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs",
+   "ts": 1798650062.0
+  },
+  {
+   "src": "Decrypt",
+   "title": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Deposit Bug in Its Software",
+   "link": "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug",
+   "ts": 1798648618.0
+  },
+  {
+   "src": "The Block",
+   "title": "Trump signs DEATH BETS Act, banning prediction market bets on war and assassination",
+   "link": "https://www.theblock.co/news/regulation/2026-12-30-trump-signs-death-bets-act-banning-prediction-market-bets-on-war-and-assassination-458058",
+   "ts": 1798658030.0
+  },
+  {
+   "src": "The Block",
+   "title": "The Trillion-Dollar Haircut",
+   "link": "https://www.theblock.co/newsletters/data-and-insights/2026-12-30-the-trillion-dollar-haircut-etf-carnage-456572",
+   "ts": 1798652100.0
+  },
+  {
+   "src": "The Block",
+   "title": "New York regulator aligns stablecoin rules with GENIUS Act ahead of January rollout",
+   "link": "https://www.theblock.co/news/regulation/2026-12-30-new-york-regulator-aligns-stablecoin-rules-with-genius-act-ahead-of-january-rollout-458052",
+   "ts": 1798651338.0
+  }
+ ],
  "last_sent": "2026-12-30"
 }
