@@ -13,10 +13,10 @@
    "stop_pct": 4.0,
    "level": 72.213,
    "symbol": "HYPE",
-   "cur_stop": 69.35914224,
-   "hit": 0,
-   "remaining": 1.0,
-   "r": 0.0,
+   "cur_stop": 72.2491065,
+   "hit": 1,
+   "remaining": 0.5,
+   "r": 0.11916832988298584,
    "closed": false,
    "tp_r": [
     2.0,
@@ -28,7 +28,7 @@
     0.25,
     0.25
    ],
-   "last_ts": 1798813706759,
+   "last_ts": 1798820356370,
    "status": "open"
   }
  ],
