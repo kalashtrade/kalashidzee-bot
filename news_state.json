@@ -802,6 +802,25 @@
   "https://www.theblock.co/news/ecosystems/2026-12-31-bittensor-developers-failed-to-apply-security-fix-before-229000-tao-theft-foundation-says-458084"
  ],
  "x_last": {},
- "pool": [],
+ "pool": [
+  {
+   "src": "The Block",
+   "title": "Crypto VC funding fell 40% in 2026, with fewer but larger deals",
+   "link": "https://www.theblock.co/news/deals/2026-12-31-crypto-vc-funding-fell-40-in-2026-with-fewer-but-larger-deals-458118",
+   "ts": 1798756333.0
+  },
+  {
+   "src": "The Block",
+   "title": "Best and worst crypto stocks of 2026: Riot Platforms bucks trend as Coinbase, Strategy and more slide",
+   "link": "https://www.theblock.co/news/markets/2026-12-31-best-worst-crypto-stocks-2026-strategy-riot-coinbase-456332",
+   "ts": 1798745462.0
+  },
+  {
+   "src": "The Block",
+   "title": "CryptoQuant says bitcoin price could hit $99,000 in 2027 depending on Fed and quantum developments",
+   "link": "https://www.theblock.co/news/markets/2026-12-31-cryptoquant-says-bitcoin-price-could-hit-99000-in-2027-depending-on-fed-and-quantum-developments-458106",
+   "ts": 1798743698.0
+  }
+ ],
  "last_sent": "2026-12-31"
 }
